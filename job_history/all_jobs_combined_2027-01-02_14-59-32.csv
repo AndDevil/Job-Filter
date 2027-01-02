@@ -1,0 +1,2860 @@
+job_title,company,location,url,description,posted,salary_min,salary_max,is_remote,source,score
+Senior AI Software Engineer - Agentic & Secure LLM,IntegraTouch,"Remote, USA",https://www.indeed.com/viewjob?jk=e7829a5bf8c5719f,"**The Opportunity**
+
+**Help engineer the next generation of private, secure and autonomous enterprise AI.**
+
+IntegraTouch is partnering with a pioneering artificial intelligence company that is fundamentally changing how organizations develop, deploy, integrate and scale AI across their enterprises.
+
+Its innovative technology enables organizations to build and operate sophisticated AI solutions within their own environments, maintaining control over their proprietary data, intellectual property, AI models and infrastructure while reducing reliance on centralized cloud computing.
+
+We are seeking exceptional **AI Software Engineers, Applied AI Engineers and Solutions Engineers** who combine hands-on software development, artificial intelligence, data engineering, systems integration and business consulting expertise to transform how organizations operate.
+
+As a **Forward Deployed Engineer**, you will work directly with customers to understand their businesses, identify opportunities for innovation and personally architect, engineer and deploy AI-powered applications, intelligent agents, data models and automation solutions that deliver measurable business results.
+
+You will own the entire solution lifecycle, from business discovery and architecture through software development, integration, deployment and continuous optimization.
+
+This is an exceptional career opportunity to work on the leading edge of AI innovation, gain exposure to diverse industries and complex enterprise environments, and help shape the future of intelligent business operations.
+
+**What You Will Do**
+
+**AI Solutions Engineering & Business Transformation**
+
+* Partner with executives, business leaders and engineering teams to assess existing operations, business processes, applications, data ecosystems and technology infrastructure.
+* Identify opportunities to leverage Generative AI, Agentic AI, machine learning, predictive analytics and intelligent automation to eliminate inefficiencies and improve business performance.
+* Translate business challenges into scalable technical architectures, AI applications and implementation strategies.
+* Establish data-driven performance benchmarks, KPIs and ROI measurements to guide continuous improvement and technology investment.
+
+**AI Engineering & Full-Stack Software Development**
+
+* Architect, develop and deploy enterprise AI applications using **Python, TypeScript, JavaScript, Rust, Go, Java or C++**.
+* Build intelligent applications leveraging Large Language Models (LLMs), Small Language Models (SLMs), computer vision, natural language processing (NLP) and machine learning.
+* Develop scalable front-end and backend applications using **React, Node.js, FastAPI, microservices and event-driven architectures**.
+* Leverage **PyTorch, Hugging Face, TensorFlow and open-weight models** such as Llama, Mistral, Qwen and Gemma to develop customized enterprise AI capabilities.
+* Rapidly advance prototypes and proofs of concept into secure, scalable production solutions through iterative development and automated testing.
+
+**Agentic AI, MCP & Intelligent Orchestration**
+
+* Design and develop AI agents, multi-agent architectures and autonomous workflows capable of reasoning, planning, executing tasks and coordinating complex business processes.
+* Engineer agentic solutions using **LangChain, LangGraph, CrewAI, LlamaIndex, Semantic Kernel and comparable orchestration frameworks**.
+* Develop and integrate **Model Context Protocol (MCP) servers, clients, tools and connectors** that enable AI applications to securely discover and interact with enterprise systems, data and services.
+* Implement tool calling, function calling, context management, agent memory and agent-to-agent communication to support complex, multi-step business operations.
+* Incorporate human-in-the-loop approvals, access controls, guardrails and exception handling to ensure reliable and accountable automation.
+
+**AI, API & Enterprise Systems Integration**
+
+* Engineer secure, bidirectional integrations between AI models, intelligent agents, enterprise applications, databases and third-party platforms using **REST APIs, GraphQL, gRPC, Protobuf, SDKs and webhooks**.
+* Develop reusable APIs, connectors, middleware and microservices that enable AI capabilities to operate across modern and legacy technology environments.
+* Integrate AI solutions with **SAP, Oracle, Salesforce, ServiceNow, Microsoft Dynamics**, ERP, CRM, manufacturing and supply chain systems.
+* Leverage **Kafka, message queues, event-driven architectures and real-time data streaming** to enable intelligent, responsive business processes.
+* Implement secure authentication, authorization and data exchange using **OAuth 2.0, OIDC, mTLS, IAM and role-based access controls**.
+
+**Data Engineering, Modeling & Enterprise Intelligence**
+
+* Design and develop data models, automated ingestion frameworks and ETL/ELT pipelines using **Python, SQL, Spark, Kafka, Airflow and dbt**.
+* Integrate structured, semi-structured and unstructured enterprise data across **Snowflake, Databricks, PostgreSQL, MongoDB** and disparate legacy systems.
+* Engineer **Retrieval-Augmented Generation (RAG), embeddings, vector databases, semantic search and knowledge graphs** to deliver accurate, context-aware enterprise intelligence.
+* Leverage technologies such as **Pinecone, Milvus, Weaviate, Chroma and pgvector** to improve information retrieval and AI-assisted decision-making.
+* Develop predictive models and analytical solutions that improve forecasting, resource utilization, operational efficiency and business performance.
+
+**Private AI, Distributed Computing & Inference Optimization**
+
+* Engineer and deploy private AI solutions across customer-controlled infrastructure, on-premises environments, distributed networks and edge devices.
+* Optimize model performance through fine-tuning, quantization, model compression and hardware-aware inference using **ONNX Runtime, TensorRT, vLLM, Ollama and llama.cpp**.
+* Leverage CPU, GPU and accelerated computing resources to improve inference speed, scalability, computational efficiency and operating costs.
+* Architect local and distributed AI solutions that support data sovereignty, privacy, resilience and reduced dependency on centralized cloud infrastructure.
+
+**Intelligent Automation & Business Process Optimization**
+
+* Engineer AI-driven solutions that automate repetitive, labor-intensive and complex business processes across enterprise functions.
+* Combine AI agents, APIs, machine learning and workflow automation platforms such as **UiPath, Power Automate, Workato and n8n** to streamline end-to-end operations.
+* Develop intelligent document processing, automated decision-support, enterprise knowledge management and predictive workflow solutions.
+* Continuously analyze operational data and customer feedback to reduce processing times, minimize errors, increase productivity and improve customer experiences.
+
+**DevOps, MLOps, LLMOps & Continuous Improvement**
+
+* Establish automated **CI/CD pipelines** using Git, GitHub Actions, GitLab, Jenkins and Azure DevOps to accelerate software, AI model and data pipeline delivery.
+* Leverage **Docker, Kubernetes, Terraform, Linux, AWS, Azure and GCP** to standardize infrastructure, automate deployments and optimize resource utilization.
+* Implement MLOps and LLMOps practices using **MLflow, automated evaluations, model versioning, regression testing and deployment automation**.
+* Utilize **OpenTelemetry, Prometheus, Grafana and Datadog** to monitor application performance, model quality, inference latency, reliability and infrastructure costs.
+* Incorporate production telemetry, customer feedback and business KPIs into continuous engineering cycles to improve solution effectiveness and measurable business value.
+
+**What You Bring**
+
+* 8+ years of professional software engineering, application development or solutions engineering experience.
+* Demonstrated success architecting, developing, integrating and deploying production-grade AI solutions.
+* Strong hands-on programming expertise, particularly in Python, and experience developing enterprise applications and APIs.
+* Practical experience with Generative AI, Agentic AI, LLMs, RAG, intelligent automation and modern AI integration patterns.
+* Strong understanding of data engineering, distributed systems, enterprise architecture and modern software delivery practices.
+* Experience translating complex business requirements into innovative, scalable technology solutions.
+* Exceptional analytical, consultative, communication and customer engagement skills.
+* Ability to operate independently in a fast-paced, entrepreneurial environment while collaborating with multidisciplinary engineering teams.
+* Bachelor's or advanced degree in Computer Science, Software Engineering, Artificial Intelligence, Data Science or equivalent professional experience.
+
+*Candidates are not expected to possess expertise in every technology referenced. We value strong engineering fundamentals, demonstrated problem-solving capabilities and the ability to rapidly adopt emerging technologies.*
+
+**What Sets You Apart**
+
+* Forward deployed engineering, AI consulting or customer-facing technology professional services experience.
+* Experience implementing private AI, decentralized AI, multimodal AI or distributed inference solutions.
+* Expertise in enterprise modernization, business process reengineering and operational excellence.
+* Experience delivering measurable improvements in productivity, profitability, cost reduction and operational efficiency.
+* A passion for experimentation, emerging technologies and solving problems that have yet to be solved.
+
+**Why This Opportunity?**
+
+**The career exposure is extraordinary.**
+
+You will work at the intersection of artificial intelligence, software engineering, business strategy and enterprise transformation, gaining experience that few traditional engineering positions can offer.
+
+* **Pioneer emerging AI technologies** across private AI, agentic systems, distributed intelligence and autonomous operations.
+* **Solve real-world business challenges** across diverse industries and sophisticated enterprise environments.
+* **Own the entire engineering lifecycle**, from executive-level discovery through hands-on development and deployment.
+* **Influence product innovation** alongside AI researchers, software engineers and technology leadership.
+* **Accelerate your professional development** within a fast-paced organization operating at the forefront of AI innovation.
+* **See the measurable impact of your work** on how organizations operate, compete and grow.
+
+If you possess the technical depth of a software engineer, the architectural mindset of a solutions engineer and the business acumen of a consultant, this opportunity offers a unique platform to put all three into practice.
+
+**Engineer intelligent solutions. Transform business operations. Shape the future of private AI.**
+
+Pay: $180,000.00 - $220,000.00 per year
+
+Work Location: Remote",2026-12-31,180000.0,220000.0,True,jobspy/indeed,26
+Senior Software Engineer,BRIGHTPEERS,"Glendale, AZ, USA",https://www.indeed.com/viewjob?jk=d59ae495235ed050,"**Job Summary**
+
+As a Senior Software Engineer, you’ll shape, build, and improve reliable software across web applications and services. You’ll guide system design, make thoughtful technology choices, and collaborate through Agile software development to deliver solutions that meet user and business needs. Your impact: By designing scalable systems and dependable APIs, you help users access responsive, reliable applications.
+
+**Duties**
+
+* Lead software design and application development, from technical planning through implementation, testing, and maintenance.
+* Build web development solutions using Ruby on Rails, JavaScript, JavaScript frameworks, and front-end development practices; React and Express experience is relevant.
+* Design REST (Representational State Transfer) and RESTful APIs, microservices, and SQL-backed services, including MySQL databases.
+* Apply design patterns, version control, and CI/CD (continuous integration and continuous delivery) practices using tools such as Git, GitHub, or SVN.
+* Work with IT and cloud infrastructure, including AWS, Azure, and Linux environments; support role-based access control (RBAC) where appropriate.
+
+**Experience**
+
+* Strong software engineering and software development experience, including system design for system development, scalability, and production-quality delivery.
+* Knowledge of programming languages such as Python, C, C++, VBA, or Java; experience across these languages is not required.
+* Familiarity with Agile methods, APIs, cloud infrastructure, and collaborative version control workflows.
+* Quantum engineering knowledge is a nice-to-have; it is not required for this role.
+
+Pay: $134,000.00 - $154,000.00 per year
+
+Benefits:
+
+* 401(k)
+* 401(k) 10% Match
+* 401(k) 2% match
+* 401(k) 3% Match
+* 401(k) 4% Match
+* 401(k) 5% Match
+* 401(k) 6% Match
+* 401(k) 7% Match
+* 401(k) 8% Match
+* 401(k) matching
+* Dental insurance
+* Free health screenings
+* Health insurance
+* Health savings account
+* Language training provided
+* Relocation assistance
+* Vision insurance
+
+Work Location: Hybrid remote in Glendale, AZ 85303",2027-01-02,134000.0,154000.0,False,jobspy/indeed,21
+Software Developer,Broadcastwell,"Remote, USA",https://www.indeed.com/viewjob?jk=1449fc3a54372062,"Software Developer | $120,000 to $150,000 a year | Remote, United States | Full time
+
+We build software that shows companies what AI search says about them and which sources it cites. We are hiring at Broadcastwell.
+
+What you will do  
+You build features from a React screen to the TypeScript service that saves a draft. You show the sources behind an answer and test what happens when a customer retries a failed save.
+
+What we look for  
+We look for someone who has shipped a customer-facing feature that reads and writes data through an API. You can test a screen with a keyboard and explain what a screen reader announces.
+
+You need US work authorization and your own equipment. We offer no visa sponsorship, E-Verify participation or I-983 support. Hours are flexible within US time zones. This role offers no equity.
+
+We read every application, talk with you about the work and use a paid sample task where the role calls for it.
+
+Apply by 28 February 2027.  
+https://broadcastwell.com/careers/software-developer?source=indeed
+
+Broadcastwell LLC is an equal opportunity employer. For an adjustment, email hello@broadcastwell.com.
+
+Pay: $120,000.00 - $150,000.00 per year
+
+Work Location: Remote",2027-01-01,120000.0,150000.0,True,jobspy/indeed,18
+Cryptographic Software Engineer (Remote),EndoSec LLC,"West Lafayette, IN, USA",https://www.indeed.com/viewjob?jk=a9cb63116aa87739,"***Software Engineer (Embedded Security and Cryptography)***
+
+Location: Remote  
+Clearance: Must be eligible to obtain and maintain a U.S. government security clearance
+
+**About EndoSec**  
+EndoSec is a small, veteran-owned hardware and software security company serving the aerospace and defense industry. We build cryptographic and hardware security technology, including post-quantum cryptography (PQC), memory encryption, and physically unclonable functions (PUFs).
+
+**About the Role**  
+You will write the low-level software behind our security products, from firmware and drivers to cryptographic libraries. You will work directly with our hardware and FPGA engineers. We are open to a range of experience levels, and scope will match your background.
+
+**What You'll Do**
+
+* Develop embedded firmware and drivers in C, C++, and Assembly
+* Implement and optimize cryptographic algorithms, including AES, SHA, and PQC
+* Build software for our trusted module products
+* Integrate software with custom hardware and FPGA IP cores
+* Create test and verification tools to validate function, performance, and security
+* Review code, find and fix vulnerabilities, and write clear technical documentation",2026-12-31,,,True,jobspy/indeed,18
+"Infrastructure Software Engineer, Fleet Automation",Dropbox,"Remote, USA",https://www.indeed.com/viewjob?jk=ebee6709618ab257,"* Remote - US: Select locations
+* Remote
+* Engineering
+* Full Time
+
+Dropbox is a Virtual First company. For this role, we are hiring in Zones 2 and 3. Zones are determined by your zip code; if you’re within 100 miles of a listed metro area (straight-line radius), you’re included in that Zone. Please
+
+out our blog post on this topic and more here.
+
+### **Responsibilities**
+
+* Build infrastructure capable of managing metadata for hundreds of billions of files, handling hundreds of petabytes of user data, and facilitating millions of concurrent connections.
+* Lead the expansion of Dropbox's function as the data-fabric, connecting hundreds of millions of applications, devices, and services globally, while also driving initiatives to enhance interoperability and adaptability across diverse ecosystems.
+* Measure and optimize Dropbox's analytics platform to maintain its status as one of the most advanced in the industry for extracting meaningful insights from vast data volumes.
+* Collaborate with cross-functional teams to innovate and implement solutions that enhance the performance, reliability, and security of Dropbox's infrastructure, ensuring a seamless experience for users worldwide.
+* Mentor and guide junior team members, sharing knowledge and best practices to cultivate a culture of continuous learning and professional growth within the infrastructure engineering team.
+* Stay current with emerging technologies and industry trends to continuously enhance Dropbox's infrastructure and maintain a competitive edge in the market.
+
+Many teams at Dropbox run Services with on-call rotations, which entails being available for calls during both core and non-core business hours. If a team has an on-call rotation, all engineers on the team are expected to participate in the rotation as part of their employment. Applicants are encouraged to ask for more details of the rotations to which the applicant is applying.
+
+### **Requirements**
+
+* BS, MS, or PhD in Computer Science or related technical field involving coding (e.g., physics or mathematics), or equivalent technical experience
+* 5+ years of professional software development experience
+* Proven track record constructing and managing expansive, multi-threaded, geographically dispersed backend systems
+* Proficient in programming and debugging across a range of languages such as Python, Go, C/C++, or Java
+* Proficiency with operating system internals, filesystems, databases, networks, and compilers.
+* Proven track record of defining & delivering well-scoped milestones/projects
+* Ability to independently define right solutions for ambiguous, open-ended problems
+
+### **Preferred Qualifications**
+
+* Familiarity with Semaphores and Mutexes
+
+### **Durable Skills**
+
+AI fluency means using these tools to *amplify* human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve:
+
+* **Awareness:** Understand yourself and others.
+* **Judgment:** Evaluate information and make decisions in complex situations.
+* **Adaptability:** Learn, adjust, and stay effective through change.
+* **Connection:** Communicate, collaborate, and build trust.
+
+Dropbox is an equal opportunity employer. We are a welcoming place for everyone, and we do our best to make sure all people feel supported and connected at work.",2026-12-31,168000.0,255600.0,True,jobspy/indeed,13
+"Senior Full-Stack Developer (TypeScript, Google Cloud)",Sentinel Oaks Advisory LLC,"Remote, USA",https://www.indeed.com/viewjob?jk=2b2b3f41c161f284,"**About The Work**
+
+Sentinel Oaks Advisory LLC is a veteran-owned consulting firm in Michigan. We are proposing a new internal operations system for an organization with several hundred staff, and we want a senior developer on the team as our subcontractor. The work depends on the client awarding us the contract. We expect that decision around early February 2027.
+
+**What You Would Build**
+
+* A configurable approval workflow engine that replaces about 20 online forms
+* An AI assistant that answers policy questions from internal documents, cites its sources and respects each user's document permissions
+* A staff support request module
+* Single sign-on, role-based access and audit logging
+* Screens that meet WCAG 2.1 AA accessibility
+
+**What You Would Use**
+
+TypeScript and Node.js, Google Cloud (Cloud Run, Firestore, Cloud Storage, Vertex AI), Terraform and GitHub Actions.
+
+**What You Need**
+
+* Production systems you have built and run in TypeScript and Node.js
+* Hands-on Google Cloud work, or strong experience on another major cloud and a clear plan to move over
+* Experience protecting personal or financial information in a live system
+* A client or employer reference from a project in 2022 or later
+* You must live and work in the United States for the whole project, because of the client's access rules
+
+**Terms**
+
+* About 450 hours, February to July 2027
+* Fully remote, with overlap with US Eastern business hours
+* Independent contractor under a written subcontract, paid by the hour. This is not an employee position and has no benefits.
+* You would be named in our proposal with a short bio, only with your approval
+* A second person reviews every change. AI coding tools are fine if no client data goes into them.
+
+**Timing**
+
+Please apply by Monday, January 4, 2027. We need to name our developer that day.
+
+Pay: $110.00 - $125.00 per hour
+
+People with a criminal record are encouraged to apply
+
+Application Question(s):
+
+* Will you live and work in the United States for the whole project, February to July 2027? (Yes or no)
+* Are you authorized to work in the United States? (Yes or no)
+* How many years have you built production systems in TypeScript or Node.js?
+* Which Google Cloud services have you run in production, and for what?
+* Link or describe two or three similar projects. What did you personally build on each?
+* Describe a live system you built that handles personal or financial information. What access controls and logging did you use?
+* Can you give us a client or employer reference for a project from 2022 or later, who can take a call the week of January 4? (Yes or no)
+* What is your hourly rate as an independent contractor?
+* If selected, may we name you in our proposal with a short bio you approve? (Yes or no)
+
+Work Location: Remote",2026-12-30,110.0,125.0,True,jobspy/indeed,13
+"Senior Software Development Engineer in Test, Confidential Computing - SDET",NVIDIA,"Santa Clara, CA, USA",https://www.indeed.com/viewjob?jk=5c0490c9f444c20e,"We are looking for Senior Software Development Engineer in Test to join our Confidential Computing team for NVIDIA's Enterprise SWQA team. Are you passionate about new feature development, automation development, test and validation infrastructure? Do you excel using AI tools to aid in solving complex issues? We'd love to have your skills on the team!
+
+  
+
+As an engineer on this Confidential Computing QA team, you will do many feature development that include test plan development, automate testbench independent test specification and execution workflows for worldwide chip validation teams running tests on silicon along with automation framework/infrastructure development. You will develop a system operating at large scale, running hundreds of tests per day in distributed heterogeneous servers with NVIDIA's GPUs connect to verify multiple designs/POR in many configurations those are sitting in automation farm or in cloud. You will continuously innovate and develop scalable, reliable, high performance systems and tools to enable the next generation of chips.
+
+  
+
+**What you’ll be doing:**
+
+* Develop test plan and orchestrate testing for Compute software releases on all new compute architecture platforms including Tesla GPUs, NVIDIA turnkey systems and OEM systems.
+* Develop a robust test infrastructure incorporating advanced AI tools to significantly enhance our testing capabilities and streamlining operations for more efficient and accurate results.
+* Improve code coverage, elevating the overall quality of our codebase and reliability of our testing processes and develop roadmaps prioritizing software development schedule for full life-cycle of tool development, test, and deployment
+* Collaborate across teams to identify new features and lead developers in definition, automation implementation, and productization of those features in timely manner
+* Build and operate key pieces of a complete infrastructure for automation framework development, as well as, lead and develop automation support and participate in automation of manual test cases, working closely with automation infrastructure
+* Focus on an efficient customer experience by improving both usability and ease to attain optimal performance
+* Test both software functionality and internal code/structure and run regression tests for existing CUDA/Driver features.
+Work in a dynamic agile software development team with very high production quality standards.  
+
+  
+
+**What we need to see:**
+
+* BS or MS in Engineering (or equivalent experience) with 5+ years testing SW development cycle.
+* Solid understanding of embedded systems, Linux, Python, C and C++.
+* Experience with Hypervisors is a big plus along with focus on cloud infrastructure, platform security, or highly regulated deployment environments.
+* Proven experience with AI tools for automation and test plan development directly applied to daily tasks. This expertise is crucial for enhancing performance, developing robust frameworks, and increasing test coverage.
+* Strong technical skills, with deep understanding of orchestration & automation systems, data centers and cloud architecture combined.
+* Solid understanding in QA methodology and pay attention to details.
+* Knowledge in Cluster and cluster management.
+* Experience in developing test strategies, high quality test plans and test execution
+Proficient in building test setups and fine tuning in HW and SW  
+
+  
+
+**Ways to stand out from the crowd:**
+
+* Expertise in developing embedded system features, combined with solid knowledge of both software and hardware stacks.
+* Apply AI-powered tools to improve efficiency and quality, including test case/plan/script generation, defect detection, CBTP, bug fixing and day to day assistance
+* Experience with Configuration and deployment management (Ansible), Containers (Docker) and Virtualization infrastructure software (Xen, KVM,Hyper-V)
+* Good understanding of C/C++ toolchain in Linux including cross-compilation (C, C++, automake/autoconf, cmake, meson).
+Background with parallel programming, ideally CUDA C/C++ and OpenACC  
+
+  
+
+#SDETSChiring
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 138,750 USD – 266,500 USD.
+
+You will also be eligible for equity and benefits .
+
+Applications for this job will be accepted at least until January 4, 2027.
+
+This posting is for an existing vacancy.
+
+NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",2026-12-31,138750.0,266500.0,False,jobspy/indeed,11
+Java Developer (Remote Opportunity),Mind Computing,"Remote, USA",https://www.indeed.com/viewjob?jk=f4e01414fafae615,"Mind Computing is seeking a fulltime, 100% remote **Full Stack Java Developer** to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience in full stack software development, with strong expertise in Java, Spring Boot, modern front-end frameworks, and relational databases. This individual will contribute to system architecture and technical design decisions, lead development efforts, mentor engineering teams, and deliver scalable, secure, and high-performing software solutions.
+
+The candidate must reside within the continental US.
+
+**Responsibilities:**
+
+* Design, develop, and maintain full stack applications using Java, Spring Boot, REST APIs, React or Angular, and PostgreSQL.
+* Drive technical design and architecture decisions to ensure application scalability, performance, security, and maintainability.
+* Translate business and functional requirements into effective technical solutions.
+* Lead development efforts, mentor team members, and provide technical guidance throughout the software development lifecycle.
+* Conduct code reviews and enforce development standards, coding best practices, and security requirements.
+* Develop and maintain automated testing strategies using tools such as JUnit, Cypress, and Playwright.
+* Troubleshoot and resolve complex application, integration, and system performance issues.
+* Collaborate with product, QA, DevOps, and business teams to support successful software delivery.
+* Participate in all phases of the software development lifecycle, including planning, design, development, testing, and deployment.
+* Identify opportunities to improve application architecture, development processes, and overall system performance.
+* Contribute to team objectives and take on additional responsibilities as needed.
+
+**Qualifications:**
+
+* Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience.
+* 5+ years of experience as a Full Stack Java Developer, with technical leadership or team lead experience.
+* Strong proficiency in Java (17 or later), Spring Boot, REST APIs, and microservices architecture.
+* Hands-on experience with front-end frameworks such as React or Angular.
+* Strong experience with PostgreSQL, SQL, and relational database development.
+* Experience with Python for scripting or application development.
+* Experience designing and developing scalable, distributed applications and systems.
+* Demonstrated ability to mentor developers and provide technical leadership to engineering teams.
+* Strong verbal and written communication skills, with the ability to collaborate effectively with technical and non-technical stakeholders.
+
+**Additional Qualifications:**
+
+* Experience supporting the Department of Veterans Affairs (VA) or other federal government agencies.
+* Experience with cloud platforms such as AWS and Azure.
+* Familiarity with DevOps practices, CI/CD pipelines, and automated deployment processes.
+* Strong understanding of system performance, scalability, monitoring, and observability.
+* Relevant certifications in Java development, cloud technologies, or Agile methodologies.
+* Ability to obtain a government security clearance.
+
+**Benefits:**
+
+* Medical/Dental/Vision
+* 401k with Employer Match
+* PTO + Federal Holidays
+* Corporate Laptop
+* Training Opportunities
+* Remote Opportunity
+
+Note: Selected candidates will be required to complete fingerprinting at a government facility and undergo a background check as part of the hiring process.
+
+Mind Computing is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, or protected veteran status.
+
+At this time, we are unable to offer sponsorship.",2026-12-31,105000.0,115000.0,True,jobspy/indeed,10
+Software Engineer II - Java,MeridianLink,"Remote, USA",https://www.indeed.com/viewjob?jk=9b530bf762d3e978,"**Location**
+------------
+
+US Remote
+
+**Employment Type**
+-------------------
+
+Full time
+
+**Location Type**
+-----------------
+
+Remote
+
+**Department**
+--------------
+
+Research & Development
+
+**Compensation**
+----------------
+
+* $84,480 – $133,400
+
+MeridianLink runs a comprehensive background check, credit check, and drug test as part of our offer process.
+
+I**t is not typical for offers to be made at or near the top of the salary range.** The actual salary will be determined based on experience and other job-related factors permitted by law including geographical location.
+
+Meridianlink offers:
+
+* Insurance coverage (medical, dental, vision, life, and disability)
+* Flexible paid time off
+* Paid holidays
+* 401(k) plan with company match
+* Remote work
+
+All compensation and benefits are subject to the terms and conditions of the underlying plans or programs, as applicable and as may be amended, terminated, or superseded from time to time.
+
+#LI-REMOTE
+
+  
+
+The Software Engineer II - Java supports Task Automation Platform. Task Automation Platform lets our customers automate their lending workflows — credit checks, compliance screenings, human reviews, AI-assisted decisions — through a visual designer, without writing code every time something changes.
+
+This role has a modern expectation: you’ll use AI coding tools to move fast. We’re not looking for someone who writes every line by hand — we’re looking for someone with the judgment to direct AI effectively, review what it produces critically, and own the outcome.
+
+**Expected Duties:**
+
+* Handle a broad range of engineering tasks, from bug fixes to feature development on the Task Automation platform
+
+* Design, implement, and maintain Java back-end services and APIs and TypeScript front-end web applications
+
+* Design software components, partnering with senior engineers on complex system design
+
+* Analyze user requirements and translate them into working code that meets specifications
+
+* Test to ensure solutions follow specifications, and debug and resolve technical issues
+
+* Recommend improvements to existing systems and infrastructure
+
+* Share knowledge with and support Engineer I team members
+
+**Qualifications: Knowledge, Skills, and Abilities**
+
+A Mid-Level (L2) engineer has solid working knowledge of their area, completes most assignments independently, and seeks guidance on complex system design.
+
+* Roughly 3–5 years of professional software engineering experience;
+
+* Bachelor’s degree or equivalent work experience
+
+* In-depth knowledge of Java, with working proficiency in TypeScript
+
+* Solid understanding of algorithms, data structures, and system design principles
+
+* Preferred experience with workflow or task orchestration systems: Temporal, Apache Conductor, Camunda, Quartz, AWS Step Functions, or similar; understanding of retry semantics, idempotency, and failure recovery
+
+* Experience building and operating REST APIs consumed by other services
+
+* Experienced with Docker and Kubernetes
+
+* Demonstrated use of AI coding tools in your day-to-day work
+
+* Developing specialization in an area such as back-end development, front-end development, or DevOps
+
+* Ability to analyze problems, identify root causes, and communicate clearly with partners
+
+Compensation Range: $84,480 - $133,400
+
+Apply for this Job",2026-12-31,84480.0,133400.0,True,jobspy/indeed,10
+Workday Software Engineer,Advocate Aurora Health,"Allenton, WI, USA",https://www.indeed.com/viewjob?jk=8823c820b9f3443f,"We are looking for a Workday Developer with experience creating inbound and outbound integrations for the Workday ERP application. An ideal candidate will have experience in developing Workday Integrations for one or all the following areas Finance, Accounts Payable, and Supply Chain.
+
+  
+
+Major Responsibilities:
+
+* Create, modify, and design Workday integrations using the following: Workday Studio, EIB, Connector, Extend, and Orchestrate.
+* Design and develop components and/or reports for Workday integrations that include use of Workday BIRT, REST/SOAP API, calculated fields, integration security, custom reports, XML transformations
+* Complies with established coding standards and development processes to ensure quality.
+* Analyzes system requirements and existing business processes and information systems. Participates in business process reviews.
+* Assists in systems planning, scheduling and implementation. Initiates corrective action to stay on schedule.
+* Assists with server troubleshooting/configuration and architecture.
+* Designs and develops components for all application tiers, business logic, security, and web services.
+* Creates prototypes and codes, tests, debugs, documents and implements moderately complex integrations and software applications.· Assists and provides guidance to other staff on issues related to Workday development. Assists with the development and maintenance of internal training material.· Support production, testing, and development tenants including rotational on call support.
+  
+
+  
+
+Licensure, Registration, and/or Certification Required:
+
+* + None Required.
+
+Education Required:
+
+* + Bachelor's Degree (or equivalent knowledge) in Computer Science or related field.
+
+Experience Required:
+
+* + Typically requires 3 years of experience in Workday Integration Development
+
+  
+  
+
+Fully Remote Role from these states: AL, AK, AR, AZ, DE, FL, GA, IA, ID, IL, IN, LA, KS, KY, ME, MI, MO, MS, MT, NC, ND, NE, NH, NM, NV, OH, OK, PA, SC, SD, TN, TX, UT, VA, WI, WV, WY.
+
+  
+  
+
+Due to complex requirements, remote work is NOT permitted for short or long periods in: CA, CO, CT, HI, MA, MD, MN, NJ, NY, OR, RI, VT, WA and working Internationally (this includes working while on vacation).
+
+  
+  
+
+**No relocation, US Citizen, Green Card holders ONLY**
+
+  
+  
+
+Knowledge, Skills & Abilities Required:
+
+* Experience with Workday Studio for complex integrations
+* Workday Integration Cloud – Knowledge of EIB (Enterprise Interface Builder) and Core Connectors.
+* Workday Extend – Ability to develop custom applications within Workday
+* Workday BIRT (Business Intelligence and Reporting Tools) – Custom reporting experience
+* Workday REST/SOAP APIs – Understanding of Workday Web Services for integration
+* Workday Calculated Fields – Creating and managing calculated fields for reporting and business logic
+* Workday Security & Business Process Frameworks – Configuring integration security, security groups, and workflow automation
+* Programming and development skills XSLT, XML, JSON – For data transformation and integrations.
+* Additional Programming and development skills a plus including Java, Python, or other scripting languages.
+* Report writing – creating Workday advanced reports and composite reports.
+* Business Process Configuration – Setting up and optimizing workflows.
+* Project Management – Experience with Jira, ServiceNow, or other project-tracking tools.
+* Working knowledge of the Microsoft office suite tools such as but not limited to SharePoint, Teams, OneNote, Excel, Word, and Outlook.
+* Familiarity with configuring applications and required security on Microsoft based servers.
+* Attention to software quality, using tools and methods such as source control, unit testing, debugging, and continuous integration.
+* Ability to interact and work through technical requirements with clients to formulate and document project design and implementation requirements.
+* Demonstrated written and verbal communications skills when consulting with internal and external partners.
+* Strong organizational and analytical skills. Ability to gather and organize data.
+* Strong problem and issue resolution skills.
+* Ability to handle multiple tasks, set appropriate priorities and accomplish assignments in a thorough and timely manner.
+  
+
+  
+
+**Physical Requirements and Working Conditions:**
+
+* Must have functional vision and ability to use a computer the majority of the day.
+* Position requires some travel. May be exposed to road and weather hazards.
+* Generally exposed to a normal office environment.
+* Operates all equipment necessary to perform the job.
+  
+
+*This job description indicates the general nature and level of work expected of the incumbent. It is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities required of the incumbent. Incumbent may be required to perform other related duties.*
+
+FLSA Classification: This position is classified as exempt under the federal Fair Labor Standards Act and any applicable state law. Exempt teammates are generally not eligible for overtime compensation.
+
+  
+
+**Our Commitment to You:**
+
+Advocate Health offers a comprehensive suite of Total Rewards: benefits and well-being programs, competitive compensation, generous retirement offerings, programs that invest in your career development and so much more - so you can live fully at and away from work, including:
+
+**Compensation**
+
+* Base compensation within the position’s pay range based on factors such as qualifications, skills, relevant experience, and/or training
+* Premium pay such as shift, on call, and more based on a teammate's job
+* Incentive pay for select positions
+* Opportunity for annual increases based on performance
+
+**Benefits and more**
+
+* Paid Time Off programs
+* Health and welfare benefits such as medical, dental, vision, life, and Short- and Long-Term Disability
+* Flexible Spending Accounts for eligible health care and dependent care expenses
+* Family benefits such as adoption assistance and paid parental leave
+* Defined contribution retirement plans with employer match and other financial wellness programs
+* Educational Assistance Program
+
+Note: Eligibility for programs listed above may depend on your FTE or status (e.g., full-time, part-time, per diem, temporary, etc); please ask a Recruiter for more information during an interview.",2026-12-31,38.2,57.3,True,jobspy/indeed,10
+Founding Engineer,Atmos Clinic,"New York, NY, USA",https://www.indeed.com/viewjob?jk=5e601eb8cdb36a8d,"**About Atmos Clinic**
+
+Atmos Clinic is a seed-stage healthcare startup based in New York City, building a new way for everyday Americans to access and pay for healthcare. We recently raised $6 million from Define Ventures, Next Ventures, Tau Ventures, and leading health-tech founders and CEOs, giving us the backing to build an ambitious company for the long term.
+
+Atmos was started by a team of repeat founders who have built clinical AI, modern health benefits, and care delivery products at companies including Ambience Healthcare and Oscar Health. You’ll build alongside a technical founding team including a physician-builder who has developed clinical AI agents and rigorous evaluation systems from scratch and a product-minded builder who has independently launched several full-stack applications from idea to production. The founders are hands-on contributors, and you’ll work with them on architecture, implementation, and product decisions.
+
+Atmos Clinic is addressing a broken healthcare system: employers are facing roughly 15% increases in health insurance costs every year, stifling wage increases, while rising deductibles leave many people insured on paper but unable to afford everyday care.
+
+Atmos Clinic is an AI-native care platform that combines 1) chat-based advanced virtual primary care, 2) an employer-sponsored healthcare expense card, and 3) a marketplace of transparently priced local healthcare services. Employers can switch to more affordable health insurance plans and use the savings to offer Atmos Clinic on top, finally giving their employees a better healthcare experience at a lower cost.
+
+We want Atmos to feel nothing like a traditional healthcare product. Talk to it like ChatGPT. Find care like Airbnb. Spend like Ramp. We’re building a world-class consumer experience and pushing the boundaries of interaction and visual design, drawing inspiration from products like HeyClicky, Wispr Flow and Partiful. The goal isn't just to make healthcare work better, but to make it feel simpler, more intuitive, and more delightful to use.
+
+The Role
+
+This is a backend-focused full-stack role. You’ll own the services, APIs, and data models that power clinical and financial workflows. You’ll work with the technical founders and own architecture, product decisions, and implementation.
+
+You’ll make decisions without layers of process and see your choices show up in the product quickly. You’ll work closely with our mobile engineer on API contracts, integration testing, and release planning.
+
+What You’ll Do
+
+* Turn manual work into agent workflows. Work with the team to decide what to automate and how staff should handle exceptions as we add clients and expand into new states.
+
+* Build backend services, data models, and third-party integrations for care, payments, and the marketplace, along with the internal web tools that support those workflows.
+
+* Work with fintech partners to onboard employers, set up bank accounts and the FBO account structure, and authorize payments for member reimbursements. Help decide whether to use an internal or partner ledger and how to reconcile payments.
+
+* Own what you ship in production, including authentication, testing, observability, deployment, and maintenance.
+
+* Build and verify safeguards for sensitive health and financial data and support HIPAA compliance and SOC 2 readiness.
+
+* Ship quickly, talk to users, and iterate from feedback and usage data.
+
+* Help set product priorities with the founders. Choose tools, establish practical engineering standards, and help recruit the engineering team.
+
+What Success Looks Like
+
+* In your first six months, ship backend features that members and clinicians use in the mobile app.
+
+* Automate priority workflows and use staff feedback and time spent on manual work to decide which agent workflows to expand next.
+
+* Establish testing, monitoring, and release practices that let a small team move quickly while maintaining reliability.
+
+Who You Are
+
+Must-haves
+
+* You have several years of engineering experience and have personally shipped and maintained full-stack features in production.
+
+* You want broader ownership than a large team can usually offer. You’re comfortable taking an ambiguous problem, deciding what should be built, and carrying it through to a polished product.
+
+* You’re strong in backend services, APIs, and data models, and can independently build and maintain an internal web UI. You have solid fundamentals in authentication, debugging, testing, performance, and production reliability.
+
+* You use AI development tools to explore options, plan changes, and surface edge cases before generating code. You stay close to the implementation, review changes carefully, and personally verify critical behavior with tests.
+
+* You can turn a manual process into a clear workflow, make status and exceptions easy to understand, and improve it based on user feedback.
+
+* You work independently, move quickly without being sloppy, communicate risks early, and enjoy direct feedback and high-context collaboration.
+
+Nice-to-haves
+
+* Experience building a product from the first version, or a strong desire to move from a larger company into a true zero-to-one environment.
+
+* Experience partnering with a mobile team to design, test, and ship APIs used in a production app.
+
+* Experience building AI agents.
+
+* Experience with healthcare, fintech, or other products that handle sensitive information.
+
+Practical Details
+
+* Location: New York City. We work together in person (~3 days/wk).
+
+* Employment: Full-time, with respect for work-life balance.
+
+* Compensation: $180,000–$240,000+ annual base salary, depending on experience, plus meaningful founding equity (0.5% – 2%) reflecting the ownership and impact of the role.
+
+* Benefits include health insurance and a 401(k).
+
+Contact
+
+Eshwar@AtmosClinic.com
+
+Pay: $180,000.00 - $240,000.00 per year
+
+Benefits:
+
+* 401(k)
+* Health insurance
+
+Work Location: Hybrid remote in New York, NY 10004",2026-12-30,180000.0,240000.0,False,jobspy/indeed,10
+Full Stack Software Engineer,InfinityRx,"Westbury, NY, USA",https://www.indeed.com/viewjob?jk=0e13cf09a1bba26b,"Full Stack Software Engineer
+
+Full-time | Hybrid in Westbury, NY
+
+Location: 1600 Stewart Avenue, Suite 404, Westbury, NY 11590
+
+About us
+
+InfinityRx builds the technology behind copay and patient access programs for pharma manufacturers. Our claims platform, the InfinityRx Claims Processor (ICP), runs both pharmacy and medical claims in real time, on one system. It helps decide what a patient pays at the pharmacy, at the doctor's office or at an infusion center. Pharmacies, providers and patients count on it every day, so the code you write affects real people.
+
+We are founder-led, bootstrapped and profitable. No layers. You'll work directly with the people who built the company and make the decisions.
+
+About the role
+
+We want a hands-on engineer who builds, not just closes tickets. You'll take messy problems from clients, pharmacies, providers and our own teams and turn them into working software, from idea to design to launch.
+
+AI is a core part of how we work. You'll use tools like Claude, ChatGPT and GitHub Copilot every day to research, prototype, code, test and move faster. You still own the quality of what ships.
+
+You will do well here if you like hard problems, learn fast and finish what you start. You don't need to know pharmacy or medical claims. We'll teach you.
+
+What you'll do
+
+* Build and improve our pharmacy and medical claims engine, web app, APIs and client reporting
+
+* Build tools that make it easier for providers and pharmacies to submit claims, check status and get paid
+
+* Turn complex rules, like copay accumulators, maximizers and benefit design, into software that works in real time
+
+* Make program setup simple enough that non-technical teams can do it without a developer
+
+* Work with operations and client teams to find and cut manual work and errors
+
+* Prototype and test ideas with AI tools before we build the full version
+
+* Own features from design through testing and launch
+
+* Write clean, tested code, and keep our cloud systems fast, reliable and secure
+
+* Protect patient data in everything you build (HIPAA)
+
+What you bring
+
+* 2+ years of professional software development
+
+* Java with Spring or Spring Boot
+
+* TypeScript and React
+
+* SQL, ideally PostgreSQL
+
+* Experience building and using REST APIs
+
+* Unit and integration testing (JUnit, Mocha or similar)
+
+* Experience deploying to Azure or another major cloud
+
+* Comfort with the Linux command line
+
+* Daily, hands-on use of AI tools to write, test and review code. Be ready to show us how you use them.
+
+* Good judgment on when to dig deeper and when to decide and move
+
+* Clear communication with engineers and non-technical teams
+
+* A bachelor's degree in computer science, engineering, life sciences or a related field, or equivalent experience
+
+Big pluses
+
+* Pharma copay, patient access, PBM or claims processing experience
+
+* Knowledge of pharmacy claims (NCPDP)
+
+* Knowledge of medical claims (CMS-1500, UB-04, EOBs, 837 and 835 files)
+
+* Experience building software for providers, medical billing or provider payments
+
+* Database design and query tuning, Redis or MongoDB
+
+* Datadog or similar monitoring tools
+
+* Startup or high-growth experience
+
+Why join
+
+* A small team where your work ships quickly and you own real products
+
+* Direct impact on what patients pay for their medications
+
+* A seat close to the founders, with room to grow as we grow
+
+* Hybrid schedule
+
+* Annual salary increases and performance bonuses
+
+* 401(k) with an annual company match
+
+* PTO that grows with your tenure
+
+* A modern Long Island office with a fully stocked snack kitchen
+
+* Frequent company-paid lunches and team events
+
+To apply
+
+Send your resume and a short example of something you built or fixed using AI tools.
+
+InfinityRx is an equal opportunity employer.
+
+Job Type: Full-time
+
+Pay: $100,000.00 - $150,000.00 per year
+
+Benefits:
+
+* 401(k) matching
+* Employee assistance program
+* Employee discount
+* Flexible schedule
+* Paid time off
+
+Experience:
+
+* Software engineer: 3 years (Required)
+
+Work Location: Hybrid remote in Westbury, NY 11590",2026-12-30,100000.0,150000.0,False,jobspy/indeed,9
+Senior Software Engineer – Full Stack/Backend,Worldscape Technology Inc,"Redmond, WA, USA",https://www.indeed.com/viewjob?jk=013ea3c2b893235d,"**Overview**
+
+Join the engineering team as a Senior Software Engineer – Full Stack/Backend, building and improving reliable applications and services. You’ll contribute across backend systems, APIs, databases, and user interfaces, choosing practical designs that support maintainability and scalability. Work with teammates through Agile software development and the software development life cycle (SDLC), from application design through testing and delivery.
+
+**Duties**
+
+* Design, develop, debug, test, and maintain backend systems, web applications, APIs, and web services.
+* Build and integrate RESTful APIs and microservices; contribute to distributed systems and cloud infrastructure.
+* Develop front-end features and user interfaces, and connect them to application services.
+* Design and query relational and document databases; improve data structures and application performance.
+* Use version control and continuous integration and delivery (CI/CD) practices; participate in code reviews and Scrum or other Agile workflows.
+
+Your impact: Reliable services and clear, responsive interfaces help users complete their work while giving engineering teams a foundation they can extend.
+
+**Qualifications**
+
+* Strong software engineering experience with C#,.NET, ASP.NET Core, JavaScript, and SQL; experience with Entity Framework and Microsoft SQL Server is valuable.
+* Full-stack familiarity with React, Angular, TypeScript, HTML, CSS, Bootstrap, Node.js, or React Express; backend experience with multithreading and distributed computing is useful.
+* Knowledge of REST, SOAP, JSON, XML, application and database design, object-oriented programming (OOP), unit testing, debugging, and system design.
+* Experience with Git or GitHub and CI/CD; exposure to AWS, Azure, Linux, Visual Studio, or other development environments is helpful.
+* Additional tools and technologies may include ASP, WCF, MVC, SSRS, SSIS, MySQL, PostgreSQL, MongoDB, T-SQL, PL/SQL, Hibernate, Python, Ruby on Rails, Drupal, SVN, TFS, Eclipse, IIS, UML, XSLT, AJAX, Bash, and shell scripting.
+
+Pay: $54.00 - $65.00 per hour
+
+Benefits:
+
+* Flexible schedule
+* Health insurance
+* Life insurance
+
+Work Location: In person",2026-12-31,54.0,65.0,False,jobspy/indeed,8
+Full Stack Developer III,FedEx Freight,"Memphis, TN, USA",https://www.indeed.com/viewjob?jk=03a22d05f5fb6261,"While this is a remote position, the successful candidate must reside within 50 miles of a FedEx Freight location within the continental US.  
+
+**POSITION OVERVIEW** :
+
+Leads the design, development and implementation of large scale and complex projects, ensures best practices in architecture, performance and security. Codes, tests and deploys software in all layers of the development life cycle. Provides the necessary documentation. Works with databases, APIs, servers, networks and various programming languages. Mentors team members and driving technical decisions. Works cross functionally with product and business stakeholders.
+
+  
+  
+
+**ESSENTIAL FUNCTIONS** :
+
+* Designs software code using multiple programming languages.
+* Architect and develop scalable, secure, and high-performance
+* Tests newly developed software code.
+* Documents code per the Company&#39;s processes.
+* Communicates effectively with colleagues, managers, vendors, user focus groups and comments, and other stakeholders.
+* Lead code reviews and enforce coding standards and is compatible with all hardware and software.
+* Guide and mentor junior and mid-level developers.
+* Evaluate and integrate new technologies and tools.
+* Comply with all applicable laws/regulations, as well as company policies/procedures.
+* Perform other duties as assigned.
+  
+
+  
+
+**QUALIFICATIONS** :
+
+* Bachelor's Degree/equivalent in computer science, engineering, or information systems and/or directly related work experience
+* Five (5) years’ work experience in information technology or engineering. A related advanced degree may offset some of the related work experience requirements
+* Expert-level knowledge of front-end and back-end frameworks
+* Deep understanding of software architecture and design patterns.
+* Strong written and verbal communication skills
+* Strong programming skills
+* Proven computer/coding skills in multiple languages
+* Analytical, problem solving, time management, organizational and interpersonal skills
+* Good presentation skills and ability to handle multiple projects
+* Ability to work collaboratively and communicate effectively with professionals from a range of technical and non-technical backgrounds
+  
+
+  
+
+**JOB CONDITIONS** :
+
+* Hours may vary due to operational need
+  
+
+  
+
+**Pay Transparency:**
+
+The compensation listed reflects the pay range or rate of pay reasonably expected for this posted position at the posted location(s). If this opportunity includes multiple job levels, the pay information represents the minimum and maximum range for all levels. Actual pay is determined by job-related factors permitted by law and relevant to the position, such as experience, tenure, market level, pay at the location for this job, performance, schedule, and work assignment. Eligible employees offered health, vision, dental, life, AD&D, STD and LTD insurance, employee assistance program, personal/sick paid time, 401(k) retirement savings plan, bonus potential, tuition reimbursement, adoption assistance, 2 weeks paid parental leave, paid bereavement, employee discounts, 6.67–13.34 hours vacation per month based on service time, 8 paid holidays.
+
+  
+  
+
+Pay Range: $83,799.00 - $180,202.00
+
+  
+  
+
+Colorado Pay Ranges: Colorado Springs, Grand Junction $89,665.00 - $143,465.00; Henderson, Mead $94,693.00 - $151,509.00; Gypsum $100,559.00 - $160,894.00
+
+  
+  
+
+Illinois Pay Ranges: Effingham, Kankakee, Lincoln, Quincy, Rockford $89,665.00 - $143,465.00; Aurora, Bolingbrook, Chicago Heights, Des Plaines, Elmhurst, Forest View, Joliet, Schaumburg, Summit-Argo, Zion $100,559.00 - $160,894.00
+
+  
+  
+
+New York Pay Ranges: Plattsburgh, Buffalo, Watertown, North Chili, Nichols $89,665.00 - $143,465.00; Bethpage, West Babylon $112,626.00 - $180,202.00, Montgomery $100,559.00 - $160,894.00, East Syracuse $94,693.00 - $151,509.00
+
+  
+  
+
+New Jersey Job Postings: $83,799.00 - $146,414.00
+
+This compensation range is a reasonable estimate of the current starting pay range in NJ. If this opportunity includes multiple job levels, the range is a reasonable estimate of the current starting salary for the lowest level to the current starting salary of the highest level. Actual starting pay is determined by experience relative to the job, market level, specific location and other job-related factors permitted by law. Regular full & part-time employees (who complete 91 days of employment and work a minimum average of 17 hours per week) are eligible to enroll in medical, dental, and/or vision coverage, tuition reimbursement. Full/part-time employees who are age 21 are eligible for 401(k) after one month of employment.
+
+  
+EST FedEx Freight, Inc  
+FedEx Freight is an Equal Opportunity Employer, including disabled and veterans. If you have a disability and you need assistance in order to apply for a position with FedEx Freight, please e-mail at ADAAssistance@fedexfreight.com. FedEx Freight will not discharge or in any other manner discriminate against any employee or applicant for employment because such employee or applicant has inquired about, discussed, or disclosed the compensation of the employee or applicant or another employee or applicant. However, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the contractor’s legal duty to furnish information.",2026-12-30,83799.0,180202.0,True,jobspy/indeed,8
+"Senior Front End Developer - Angular, JavaScript, HTML/CSS",HCLTech,"Morrisville, NC, USA",https://www.indeed.com/viewjob?jk=3fa3b80e3eea4162,"**Job Summary**
+---------------
+
+As a Senior Developer specializing in Web Development with expertise in JavaScript, HTML, CSS, and Angular, you will be responsible for developing and implementing cutting-edge web applications. Your primary objective will be to ensure the seamless functionality and user experience of web solutions while staying updated on the latest technologies and best practices in web development.
+
+**Key Responsibilities**
+------------------------
+
+1. Develop, and implement high-quality web applications using javascript, html, css, and angular frameworks  
+2. Collaborate within team to gather and understand requirements for web development projects  
+3. Conduct testing and debugging to ensure the performance and reliability of web applications  
+4. Optimize applications for maximum speed and scalability  
+5. Stay updated on emerging technologies and trends in web development  
+6. Provide technical guidance and support to junior developers as needed
+
+**Skill Requirements**
+----------------------
+
+1. Strong proficiency in web development technologies including javascript, html, css, and angular
+  
+2. Experience with responsive design and cross browser compatibility
+  
+3. Knowledge of web development best practices and design patterns
+  
+4. Ability to troubleshoot and debug web applications effectively
+  
+5. Good communication and teamwork skills
+  
+6. Strong problem-solving abilities and attention to detail
+
+**Must Have Skill**
+-------------------
+
+Angular,Cascading Style Sheets (CSS),HTML,JavaScript
+
+**Good to Have Skill**
+----------------------
+
+**Other Requirements**
+----------------------
+
+1.Relevant certifications in Web Development and Angular are a plus",2026-12-30,,,False,jobspy/indeed,8
+Software Developer,"The Canton Group, LLC","Baltimore, MD, USA",https://www.indeed.com/viewjob?jk=4074ead26e0b5037,"**Job Summary**
+
+As a Software Developer, you’ll build and improve web applications and services that help users complete tasks reliably. You’ll contribute across application development, front-end development, and back-end software engineering, turning requirements into clear designs and maintainable code. Your impact: By designing scalable systems and dependable APIs, you’ll help users access consistent, responsive applications.
+
+**Duties**
+
+* Develop and maintain web applications using Ruby on Rails, JavaScript, and suitable JavaScript frameworks, including React and Express.
+* Design REST (Representational State Transfer) and RESTful APIs, microservices, and SQL-backed data solutions, including MySQL.
+* Apply system design, software design, and design patterns to support scalability and reliable system development.
+* Collaborate through Agile software development practices; use version control and CI/CD (continuous integration and continuous delivery) with Git, GitHub, or SVN.
+* Work with cloud infrastructure such as AWS or Azure, Linux environments, and role-based access control (RBAC); contribute to IT infrastructure as needed.
+
+**Experience**
+
+* Experience in software development, web development, application development, or software engineering; familiarity with Agile methods is valuable.
+* Working knowledge of programming languages and tools such as JavaScript, Python, C, or VBA; experience with SQL and APIs is useful.
+* Understanding of scalable systems, microservices, version control, and CI/CD; experience with cloud infrastructure is preferred.
+* Familiarity with Ruby on Rails, React and Express, Linux, MySQL, GitHub, Git, or SVN is beneficial. Quantum engineering experience is a plus, not a requirement.
+
+Pay: $95,000.00 - $142,000.00 per year
+
+Benefits:
+
+* 401(k) matching
+* Family leave
+* Happy hour
+* Health insurance
+* Health savings account
+* Partner benefits
+* Visa sponsorship
+* Work from home
+
+Work Location: Hybrid remote in Baltimore, MD 21224",2026-12-31,95000.0,142000.0,False,jobspy/indeed,5
+Software Engineer II (Java/React),Aflac,"Columbus, GA, USA",https://www.indeed.com/viewjob?jk=e4e6d60e5b962dde,"The Company: Aflac Columbus
+
+The Location:
+GA, US, 31999
+
+The Division: Digital Services
+
+Job Id: 10312
+
+**Salary Range:** $81,200 - $120,000
+
+**Job Posting End Date:** January 31, 2027
+
+  
+
+**We’ve Got You Under Our Wing**
+
+We are the duck. We develop and empower our people, cultivate relationships, give back to our community, and celebrate every success along the way. We do it all…*The Aflac Way*.
+
+  
+
+Aflac, a Fortune 500 company, is an industry leader in voluntary insurance products that pay cash directly to policyholders and one of America's best-known brands. Aflac has been recognized as Fortune’s 50 Best Workplaces for Diversity and as one of World’s Most Ethical Companies by Ethisphere.com.
+
+  
+
+Our business is about being there for people in need. So, ask yourself, are you the duck? If so, there’s a home, and a flourishing career for you at Aflac.
+
+  
+
+**Work Designation.** Depending on your location within the continental US, this role may be **hybrid** or **remote.**
+
+* If you live *within 50 miles* of the Aflac offices located in Columbus, GA or Columbia, SC, this role will be **hybrid.**This means you will be expected to work in the office for at least 60% of the work week. You will work from your home (within the continental US) for the remaining portion of the work week. Details of this schedule will be discussed with your leadership.
+* If you live *more than 50 miles* from the Aflac offices located in Columbus, GA or Columbia, SC, this role will be **remote.** This means you will be expected to work from your home, within the continental US. If the role is remote, there may be occasions that you are requested to come to the office based on business need. Any requests to come to the office would be communicated with you in advance.
+  
+
+**What does it take to be successful at Aflac?**
+
+* Acting with Integrity
+* Communicating Effectively
+* Pursuing Self-Development
+* Serving Customers
+* Supporting Change
+* Supporting Organizational Goals
+* Working with Diverse Populations
+  
+
+**What does it take to be successful in this role?**
+
+* 2+ years of progressional programming experience, including Java and Spring Boot experience building or maintaining REST APIs.
+
+  
+
+* Working knowledge of JavaScript and REACT or Angular.
+
+  
+
+* SQL and relational database experience.
+
+  
+
+* Unit testing (JUnit) and familiarity with test-driven development.
+
+  
+
+* Git, Maven, CI/CD basis.
+
+  
+
+* Experience on a Scrum/Agile team.
+
+  
+
+* Strong communication and collaboration skills.
+
+  
+
+**Would be a BIG Plus:**
+
+* AWS experience (ECS/Eargate, S3, RDS, Lambda)
+
+  
+
+* Docker/containers
+
+  
+
+* Terraform or other Infrastructure as Code
+
+  
+
+* Elasticsearch/OpenSearch
+
+  
+
+* OpenAPI/Swagger
+
+  
+
+* Production support and troubleshooting with logs/monitoring (Dynatrace, CloudWatch)
+
+  
+
+* AI-assisted development tools (GitHub, Co-Pilot or similar)
+
+  
+
+**Education & Experience Required**
+
+* Bachelor's Degree Computer Science, Information Systems or other related field
+* Two or more years of programming experience
+
+*Or an equivalent combination of education and experience*
+
+  
+
+**Principal Duties & Responsibilities**
+
+* Collaborate with cross-functional teams in the Scrum methodology to ensure timely delivery of features
+
+  
+
+* Implement test-driven development best practices
+
+  
+
+* Adhere to coding standards for resilience, data, and security
+
+  
+
+* Design, test, develop, maintain customer-facing applications in line with company requirements to meet the needs of the business
+
+  
+
+* Reviews system requirements and business processes; codes, tests, debugs and implements software solutions
+
+  
+
+* Participates in project planning sessions with clients, business analysts, and team members to analyze development requirements and make recommendations for moderate to complex systems
+
+  
+
+* Tests and implements application modules from multiple systems the team has developed or modified, ensuring application meets the needs of client and business
+
+  
+
+* Provides design recommendations, developing and integrating programs per written specifications; occasionally responsible for writing moderate to complex design specifications
+
+  
+
+* Makes moderate to complex modifications to existing software applications and modules in accordance with written specifications and division standards
+
+  
+
+* Performs other duties as required
+
+  
+
+**Total Rewards**
+
+*The salary range for this job is $81,200 - $120,000. This range is specific to the job and salary offers consider a wide range of factors that are considered in making compensation decisions, including, but not limited to: education, experience, licensure, certifications, geographic location, and peer compensation. The range has been created in good faith based on information known to Aflac at the time of the posting.*
+
+  
+
+*At Aflac, it is not typical for an individual to be hired at or near the top of the range for the role to allow for future and continued salary growth, and compensation decisions are dependent on the circumstances of each case. This salary range does not include any potential incentive pay or benefits, however, such information will be provided separately when appropriate.*
+
+  
+
+*In addition to the base salary, we offer an array of benefits to meet your needs including medical, dental, and vision coverage, prescription drug coverage, health care flexible spending, dependent care flexible spending, Aflac supplemental policies (Accident, Cancer, Critical Illness and Hospital Indemnity offered at no costs to employee), 401(k) plans, annual bonuses, and an opportunity to purchase company stock. On an annual basis, you’ll also be offered 11 paid holidays, up to 20 days PTO to be used for any reason, and, if eligible, state-mandated sick leave (Washington employees accrue 1-hour sick leave for every 40 hours worked) and other leaves of absence, if eligible, when needed to support your physical, financial, and emotional well-being. Aflac complies with all applicable leave laws, including, but not limited to, sick and safe leave, and adoption and parental leave, in all states and localities.*
+
+  
+
+*#DICE*
+
+**Nearest Major Market:** Columbus GA
+
+Apply Now »",2026-12-31,81200.0,120000.0,False,jobspy/indeed,5
+Software Engineer,ITZ,"Lexington Park, MD, USA",https://www.indeed.com/viewjob?jk=bdffdb425eb1a4e7,"Role Overview
+
+We are seeking a Software Engineer with an active Secret security clearance to design, build, and maintain secure, reliable applications supporting critical customer missions. You will collaborate directly with systems engineers, product leads, and mission stakeholders in an agile environment.
+
+Key Responsibilities
+
+* Design, develop, test, and deploy maintainable software solutions that meet functional, performance, and security requirements.
+
+* Participate in architecture reviews, code reviews, and sprint planning to uphold engineering quality.
+
+* Troubleshoot, debug, and optimize existing systems and integrations across development and production environments.
+
+* Implement secure coding practices aligned with federal cybersecurity and compliance standards.
+
+* Document technical designs, interfaces, and deployment procedures clearly for internal teams and government stakeholders.
+
+Required Qualifications
+
+* Security Clearance: Active U.S. Secret security clearance (must be eligible to maintain).
+
+* Education/Experience: Bachelor’s degree in Computer Science, Software Engineering, or a related field (or equivalent practical experience) plus [3+] years of software development experience.
+
+* Technical Skills: Proficiency in one or more modern languages such as [e.g., Python, Java, C++, C#, or TypeScript/JavaScript] and experience with RESTful APIs and relational/NoSQL databases.
+
+* DevOps & Tooling: Familiarity with Git, CI/CD pipelines, Linux environments, and containerization ([e.g., Docker/Kubernetes]).
+
+* Communication: Ability to translate mission needs into clear technical requirements and work effectively in a cross-functional team.
+
+Preferred Qualifications
+
+* Experience working on DoD or federal government programs.
+
+* Familiarity with [cloud platforms such as AWS GovCloud or Azure Government].
+
+* DoD 8140 / 8570 certification (e.g., Security+ CE) or willingness to obtain one.
+
+* Experience with Agile/Scrum delivery workflows.
+
+Benefits
+
+* Competitive salary and performance-based incentives
+
+* Comprehensive health, dental, and vision insurance
+
+* 401(k) with company match
+
+* Paid time off and federal holidays
+
+* Professional development and certification support
+
+*ITZ, LLC is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.*
+
+Pay: $120,000.00 - $180,000.00 per year
+
+Work Location: Hybrid remote in Lexington Park, MD 20653",2026-12-31,120000.0,180000.0,False,jobspy/indeed,5
+Experienced Software Developer,Josh's Landscape Management,"Gary, IN, USA",https://www.indeed.com/viewjob?jk=d39859273b345f9c,"**Overview**
+
+Join our software development team to build reliable, scalable applications that solve practical problems for users. You’ll contribute across the software engineering lifecycle, from system design and web development to testing and release, working with modern tools and established programming languages.
+
+**Duties**
+
+* Design, develop, test, and maintain applications, services, and RESTful APIs.
+* Build front-end experiences with JavaScript and JavaScript frameworks; contribute to back-end services and microservices.
+* Apply design patterns and system design principles to support scalable systems and sound software design.
+* Collaborate through Agile software development practices, version control, and continuous integration and continuous delivery (CI/CD).
+* Your impact: By delivering dependable applications and APIs, you help users access consistent, useful software.
+
+**Requirements**
+
+* Experience in software development, application development, web development, or software engineering.
+* Familiarity with REST, APIs, SQL, MySQL, Git, GitHub, SVN, Linux, and cloud infrastructure such as Azure; knowledge of IT infrastructure and role-based access control (RBAC) is useful.
+* Relevant technologies may include Ruby on Rails, Java, C#,.NET, Python, C, C++, React, and Express. Experience with one or more is valuable; expertise in every listed technology is not required.
+* Understanding of Agile, scalability, and system design for system development. Quantum engineering knowledge is a nice-to-have.
+
+Pay: From $30.00 per hour
+
+Expected hours: No more than 40.0 per week
+
+Work Location: Hybrid remote in Gary, IN 46408",2026-12-30,30.0,,False,jobspy/indeed,5
+Associate Software Engineer,Agiliti,"Eden Prairie, MN, USA",https://www.indeed.com/viewjob?jk=b521d995f20d6cd9,"**Software Engineer Job Responsibilities:**  
+Delivers IT solutions by designing, configuring, developing, installing and maintaining commercial off-the-shelf and/or custom developed applications.
+  
+  
+**Software Engineer Job Duties:**  
+
+* Determines operational feasibility by evaluating analysis, problem definition, requirements, solution development, and proposed solutions.
+* Documents and demonstrates solutions by developing documentation, flowcharts, layouts, diagrams, charts, code comments and clear code.
+* Prepares and installs solutions by determining and designing system specifications, standards, and programming.
+* Improves operations by conducting systems analysis; recommending changes in policies and procedures.
+* Obtains and licenses software by obtaining required information from vendors; recommending purchases; testing and approving products.
+* Updates job knowledge by studying state-of-the-art development tools, programming techniques, and computing equipment; participating in educational opportunities; reading professional publications; maintaining personal networks; participating in professional organizations.
+* Protects operations by keeping information confidential.
+* Provides information by collecting, analyzing, and summarizing development and service issues.
+* Accomplishes engineering and organization mission by completing related results as needed.
+* Develops software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle.
+* May perform as a technical or functional lead in modifying or configuring software projects
+* Collaborates and adds value through participation in peer code reviews, providing comments and suggestions
+* Provides reliable solutions to a variety of problems using sound problem solving techniques
+* Performs technical root cause analysis and outlines corrective action for given problems
+* Perform other duties as necessary
+
+**Software Engineer Skills and Qualifications:**  
+Analyzing Information , General Programming Skills, Software Design, Software Debugging, Software Documentation, Software Testing, Problem Solving, Teamwork, Software Development Fundamentals, Software Development Process, Software Requirements, communication skills, ability to work to another’s design,
+  
+  
+Software Engineer I (Junior)
+  
+  
+Designs, modifies, develops, writes and implements software applications. Supports and/or installs software applications and/or operating systems. Participates in the testing process through test review and analysis. Requires a bachelors degree (or equivalent experience) and 0-2 years of related experience. Has knowledge of commonly-used concepts, practices, and procedures within a particular field or application. Relies on instructions and pre-established guidelines to perform the functions of the job. Works under immediate supervision. Primary job functions do not typically require exercising independent judgment. Typically reports to a senior engineer for work direction.
+  
+  
+DISCLAIMER
+  
+This job description in no way states or implies that these are the only duties to be performed by the employee in this position. It is not intended to give all details or a step-by-step account of the way each procedure or task is performed. The incumbent is expected to perform other duties necessary for the effective operation of the department and the company.
+  
+  
+It is the policy of Agiliti to provide equal employment opportunities to all employees and applicants for employment without regard to race, color, religion, gender identity, sex, sexual orientation, national origin, age, physical or mental disability, genetic information, marital status, status as a veteran, military service, or any other characteristic protected by applicable federal, state, or local civil rights laws. In addition, Agiliti will provide reasonable accommodations for qualified individuals with disabilities. Agiliti strictly prohibits any form of retaliation against individuals who make good faith reports of alleged violations of this policy or who cooperate in Agiliti’s investigation of such reports.Affirmative Action Policy Statements
+  
+  
+You may be required to obtain certain vaccinations, or provide proof of current vaccination status, based on customer and/or company requirements. If vaccination is required, Agiliti will provide specific directions and cover the expense at a participating clinic. Please note, this includes the COVID-19 vaccination.
+  
+  
+Agiliti offers a robust suite of benefits for regular, full-time, non-union employees including: health insurance options for Medical, Dental Vision plans, Short- and Long-Term Disability plans, Flexible Spending Accounts, Health Savings Accounts, Life Insurance Options, Paid Time Off, 401K Saving Plan with employer match, Employee Discounts, Tuition Reimbursement, Daily Pay program, Employee Assistance Program, and wellness programs.
+  
+  
+Agiliti is an equal opportunity employer and provides reasonable accommodations to employees and applicants consistent with state and federal law.
+  
+  
+If you require assistance with your application, please contactrecruitingagilitihealth.com.
+  
+  
+**Primary Job Location:**  
+Corporate MN
+  
+  
+**Additional Locations (if applicable):**  
+**Job Title:**  
+Software Engineer I
+  
+  
+**Company:**  
+Agiliti
+  
+  
+**Location City:**  
+Eden Prairie
+  
+  
+**Location State:**  
+Minnesota
+  
+  
+**Pay Range for All Locations Listed:**  
+$70,977.52 - $113,520.94
+  
+  
+This range represents the low and high ends of the Agiliti pay range for this position. This base pay range information is based on the market locations shown.For sales positions, this range combines the base salary and the target incentive pay.The actual pay offered may vary depending on several factors including geographic location, experience, job-related knowledge, skills, and related factors. Dependent on the position offered, short-term and/or long-term incentives may be provided as part of the compensation. Applicants should apply via Agilitis internal or external career site.",2026-12-31,70977.52,113520.94,False,jobspy/indeed,3
+"Full Stack Developer, Business Applications",FAM Brands,"Los Angeles, CA, USA",https://www.indeed.com/viewjob?jk=2e1c9cacc41349fe,"Founded in 2000, FAM Brands designs, manufactures, and sells men's and women's sportswear and active wear apparel to major retailers, big box stores, and specialty boutiques across the country and throughout the world. Our portfolio of proprietary brands features Marika, Wildfox, Three Dots, and Balance Collection, while a partial list of licensing partners includes Orvis, Jessica Simpson, Eddie Bauer, and Woolrich.
+
+With the capacity to produce over 75 million units per year, our mission continues to be making top-quality apparel accessible to everyone at an impressive value and an irresistible price.
+
+**That's the FAM Brands difference.**
+
+Build what our teams reach for every day.
+
+A lot happens before a product reaches a store. Our sales, merchandising and product teams move fast, and we build our own software to help them do their best work. You'll own the tools they rely on most.
+
+We're looking for a curious problem solver who loves to build and loves the people they build for. You'll sit with a team in the morning, see what slows them down, and start on the fix that afternoon. Your users are down the hall, so you'll see the difference your work makes.
+
+This is a software development role. You'll use AI tools to build great software. You won't be developing or training AI models.
+
+**RESPONSIBILITIES**
+
+* Work that flows. Turn complicated, hands-on processes into tools that feel simple to use.
+
+* Clear answers. Partner with teams across the business, including finance, to turn scattered information into a picture leaders can act on.
+
+* The physical and the digital, in sync. Build software for teams who work with real products in real rooms, as well as on screens.
+
+* Data people trust. Track down what doesn't look right, fix it, and prove the fix worked.
+
+* Features people ask for by name. Listen closely, prototype quickly, and ship what makes someone's day easier.
+
+  
+
+**HOW YOU'LL WORK**
+
+* You own outcomes, not tickets. You'll help decide what to build, then build it.
+
+* You're the first person users call. You treat each question as a clue about what to improve next.
+
+* You build with AI every day, and you check what it gives you.
+
+* You launch with your users: show them what's new, watch them try it, and make it better.
+
+* You report to a director who builds too, so decisions are quick.
+
+  
+
+**ROLE REQUIREMENTS**
+
+* Something you built and shipped that people used, and the story of why you built it
+
+* Full stack ability, with strength in front end development and a framework such as React
+
+* Solid SQL, enough to build your own reports and correct live data safely
+
+* An understanding of where data comes from and how it changes along the way, and the ability to connect several sources into one source of truth
+
+* A knack for turning a loosely described problem into a feature people want to use
+
+* Daily use of AI coding tools, and the judgment to know when they're wrong
+
+* Github fluency is a must.
+
+* Patience and clarity with people who don't write code
+
+* There's no minimum number of years. Show us what you've built.
+
+  
+
+**PREFERRED QUALIFICATIONS**
+
+* PostgreSQL
+
+* Reporting or dashboard development
+
+* Experience with inventory, purchasing or expense data
+
+* Experience supporting internal business users
+
+* Apparel, retail or consumer products experience
+
+**Commitment to Equal Employment Opportunities & Diversity**
+
+FAM Brands is an equal opportunity employer that is committed to diversity and inclusion in the workplace. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic as outlined by federal, state, or local laws.
+
+This policy applies to all employment practices within our organization, including hiring, recruiting, promotion, termination, layoff, recall, leave of absence, compensation, benefits, training, and apprenticeship. FAM Brands makes hiring decisions based solely on qualifications, merit, and business needs at the time.
+
+  
+
+**California Consumer Privacy Act (CCPA) Notice for Job Applicants**
+
+FAM LLC values your privacy. This notice outlines our practices regarding the personal information of job applicants in compliance with the CCPA.
+
+**What We Collect:** We collect information you provide in your job application, including contact details, educational and employment history.
+
+**Purpose:** We use this information to evaluate your application and manage the hiring process.
+
+**Disclosure:** Your personal information may be shared with service providers assisting with recruitment and as required by law.
+
+**Your Rights:** Under the CCPA, you have the right to access and request deletion of your personal information and to not face discrimination for exercising these rights.
+
+For questions or to exercise your rights, contact recruiting@fambrands.com.
+
+By applying, you acknowledge you understand our privacy practices.",2026-12-31,100000.0,160000.0,False,jobspy/indeed,3
+Firmware Engineer,Schweitzer Engineering Laboratories,"Pullman, WA, USA",https://www.indeed.com/viewjob?jk=90335cd93714babf,"We're looking for someone passionate about Linux and building the core  
+operating system platform. This position is part of the team responsible for  
+developing, testing, and maintaining the OS used for multiple automation  
+products.
+
+**Essential Duties and Responsibilities**
+
+  
+
+* Participate in the design, implementation, and test of firmware/software systems
+* Understand hardware and software interactions, and collaborate with hardware, software, and product engineers
+* Develop, test, and maintain a Linux based OS, including:  
+  + Yocto-based build system
+  + Automated build and test systems
+  + Board bringup and new hardware enablement
+  + Debug issues and security vulnerability mitigation
+  + Integrate software from other teams, including kernel drivers and userspace components
+* Mentor Associate Engineers and Technicians
+* Follow and apply SEL Values, Principles of Operations, and World Class Manufacturing Principles
+* Understand. Create. Simplify.
+* Other duties as assigned
+
+**Required Qualifications**
+
+  
+
+* B.S. in Electrical Engineering, Computer Science, or equivalent
+* Typically 2+ years experience in one or more of the following areas:
+* Embedded systems firmware development including:  
+  + Real-time firmware design
+  + C and assembly languages
+* Embedded Linux systems development including:  
+  + C, C++, Python
+  + Other scripting languages
+* Strong writing, documentation, and speaking skills
+* Ability to learn new skills and assume new responsibilities
+* Ability to work cooperatively in a team environment
+
+**Preferred Qualifications**
+
+  
+
+* Yocto and OpenEmbedded
+* Linux Kernel Drivers and OS fundamentals
+* Embedded Linux security concepts, Secure Boot, TPM, encryption
+* Open-source contributions
+
+**Location: Pullman, W**A
+
+**Competitive pay. Superior benefits. Inspiring work.**
+
+People are at the core of our company and we hire employee-owners. We welcome you to learn more about how we support employees.
+
+* We’re 100% employee owned. Retirement benefits include an employer funded stock ownership plan (ESOP) and personal 401(k) options.
+* We offer top tier medical, prescription, dental, vision, life, and disability insurance.
+* We recognize the importance of a healthy life balance and offer: 10 paid holidays, annual vacation accrual starting at 12 days, 9 paid sick days, and paid family and medical leave that covers 90% of your pay.
+* We foster growth and development of our employees through avenues such as STEM courses, apprenticeships, tuition assistance, and engineering development programs.
+* Ask our team about other benefits including wellness, fertility, adoption, and flexible spending benefits.
+
+**Pay Range Data**
+
+**Associate Firmware Engineer: $****82,000 - $122,900**
+
+We are open to reviewing additional candidates with more or less experience and the pay range may differ if filled at a different level. Our pay ranges are determined by job and responsibility. We base our starting pay offer and title on job-related factors such as candidate experience, training, knowledge, and skills
+
+**Communication with Applicants**
+
+We communicate with all applicants. If you do not receive a response about your application, please check your SPAM filter or reach out to us at careers@selinc.com.
+
+SEL is an Equal Opportunity Employer: Vets/Disabled.",2026-12-30,82000.0,122900.0,False,jobspy/indeed,3
+Software Engineer,RecordR,"Remote, USA",https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa,"**Job Overview**
+
+As a junior Software Engineer, you’ll help build software that records and accurately transcribes data for the tool. You’ll apply system design and full-stack programming skills to support dependable audio and data workflows.
+
+**Duties**
+
+* Develop and maintain software for recording and transcription.
+* Help improve the accuracy and usefulness of captured data.
+* Contribute to system design for the tool’s software components.
+* Build and support full-stack functionality across the application.
+* Explore audio-streaming libraries that support quality workflows.
+* Your impact: Reliable recording and transcription help users work with clearer, more useful data.
+
+**Experience**
+
+* Junior-level role suited to applicants with 0–2 years of experience.
+* Java or C experience is relevant.
+* Understanding of software design and system architecture concepts.
+* Familiarity with audio-streaming libraries is preferred.
+
+Pay: $75,500.00 - $115,000.00 per year
+
+Work Location: Remote",2027-01-02,75500.0,115000.0,True,jobspy/indeed,2
+Software Engineer,Grow Financial Federal Credit Union,"Remote, USA",https://www.indeed.com/viewjob?jk=d4694ef40f757d67,"Overview
+  
+At Grow Financial Federal Credit Union, we believe in service — to our 300,000 members, 600 team members and local communities. We’re not just your average bank. We’re a credit union, owned by our members and dedicated to serving people, not profit. We know that happy, engaged people provide the best service, so we live by our mantra: Be Bold. Be Great. Have Fun. Consistently named a Top Workplace by the Tampa Bay Times among multiple national awards we strive to develop a diverse, collaborative culture where you can grow personally and professionally.
+  
+Our “work from where you do your best work” strategy provides flexibility to our team members — who currently reside across the U.S. — with a variety of remote, hybrid and in-person roles. We enjoy plenty of opportunities to stay connected through video collaboration, digital tools, community service initiatives and numerous activities. Whether you thrive in a remote setting, prefer the energy of in-person collaboration or seek a balance between the two, you'll find your fit here. Join us as we seek to make things grow — people, communities, money and dreams.
+  
+  
+Grow Financial is headquartered in Tampa, FL. For remote roles, candidates must be located in the following states: AL, AZ, AR, DE, FL, GA, ID, IN, IA, KS, KY, LA, MS, MO, MT, NE, NH, NC, ND, OH, OK, PA, SC, SD, TN, TX, UT, WV, WI, WY.
+  
+  
+**Some of our Benefits/Perks:**  
+
+* Work-life balance: 15 days of paid vacation to start, plus paid holidays and sick time
+* Family-first benefits: Paid family leave for eligible team members
+* Community impact: Two paid volunteer days each year
+* Professional development: up to $5,250 annually for full-time team members
+* Retirement readiness: 401(k) with employer contributions and matching totaling up to 8% for team members
+* Comprehensive healthcare: Medical, dental, vision, virtual care, and mental health support
+* Financial perks: Special team member discounts on consumer loans
+* Career growth and development: Dedicated in-house training team focused on helping you reach your full potential
+
+**Job Summary:**  
+The Software Engineer assists in designing, developing, and maintaining custom and package software applications to meet business and IT needs. Working under the guidance of senior team members and the Team Lead, they participate in Agile Scrum or Kanban teams to understand project requirements, design technical solutions, and write, configure, test, and deliver software for less complex projects. The Software Engineer collaborates with senior team members to learn and validate technical approaches, ensuring code quality and standards. They help identify and resolve operational issues with existing applications and technical processes. They also translate business requirements into technical specifications, design software architectures, and implement features using various programming languages and frameworks.
+  
+  
+**Required Skills/Experience:**  
+
+* Bachelor of Arts/Science degree in a tech field from an accredited university required, or comparable combination of experience and professional certifications in lieu of degree.
+* 3-5 years of relevant IT professional experience required.
+* Experience with development tools like MS Visual Studio, GIT (or other SCM), Azure DevOps, Change Management / Incident Management, ADO or Jira for documentation of work is preferred.
+* Jack Henry Symitar PowerOn development preferred. Experience with .NET, C#, Java, PowerShell, JS, or SQL in lieu of PowerOn is helpful.
+* Experience using source control and CI/CD pipelines preferred.
+* Agile or Kanban experience preferred.
+* Understanding of microservice architecture.
+* Understanding of testing methods.
+* 1 year of credit union or financial institution experience preferred.
+* SMA OpCon or similar workload automation tools nice to have.
+
+**Physical Demands:**  
+
+* Must be able to sit for extended periods of time.
+* Must be able to read, write, speak, and type English.
+* Must be able to hear and use a telephone.
+* Use of computer requires repetitive keystrokes.
+
+**Work Environment:**  
+
+* This role is fully remote, with the option to work from our HQ or retail locations.
+* May require after hours on call through department rotation.
+* May require weekend hours to support application upgrades and deployments.
+
+Apply online today!
+  
+  
+An Equal Opportunity Employer Minorities/Females/Veteran/Disabled
+  
+  
+#LI-remote",2026-12-31,,,True,jobspy/indeed,2
+Software Engineer,WeFi Technology Group,"Greenwood Village, CO, USA",https://www.indeed.com/viewjob?jk=b81db9ad1b1ba6e1,"**Job Summary**
+
+The Software Engineer designs, develops, and improves software using programming languages, web technologies, and sound engineering practices. The role combines JavaScript and framework-based development with API and EDI integration, SQL, cloud infrastructure, application security, and performance optimization. Work is carried out within an Agile software development process, with attention to reliable, maintainable solutions.
+
+**Duties**
+
+* Develop and maintain web applications using JavaScript and frameworks.
+* Design software components and support sound engineering practices.
+* Build and integrate APIs and EDI connections.
+* Work with SQL and data-related application needs.
+* Support cloud infrastructure and CI/CD workflows.
+* Apply application security and performance optimization practices.
+* Your impact: Secure, efficient integrations help users access dependable software.
+
+**Qualifications**
+
+* Knowledge of programming languages and software engineering fundamentals.
+* Familiarity with web development and JavaScript frameworks.
+* Understanding of API integration and EDI integration.
+* Working knowledge of SQL and cloud computing concepts.
+* Familiarity with CI/CD and Agile software development.
+* Ability to consider application security and performance in design.
+
+Pay: $150,000.00 - $180,000.00 per year
+
+Benefits:
+
+* 401(k)
+* 401(k) 7% Match
+* 401(k) matching
+* AD&D insurance
+* Bereavement leave
+* Caregiver leave
+* Dental insurance
+* Dependent care reimbursement
+* Dependent health insurance coverage
+* Disability insurance
+* Employee assistance program
+* Employee mentoring program
+* Flexible schedule
+* Flextime
+* Food provided
+* Free fitness classes
+* Free health screenings
+* Free parking
+* Gym membership
+* Happy hour
+* Health insurance
+* Health savings account
+* Housing allowance
+* Internet reimbursement
+* Language training provided
+* Life insurance
+* Lunch & learns
+* On-the-job training
+* Paid holidays
+* Paid jury duty
+* Paid parental leave
+* Paid sick time
+* Paid time off
+* Paid training
+* Parental leave
+* Prescription drug insurance
+* Professional development assistance
+* Referral program
+* Relocation assistance
+* Retirement plan
+* Sabbatical
+* Snacks provided
+* Tuition reimbursement
+* Vision insurance
+* Wellness program
+* Work from home
+* Work from home stipend
+
+Work Location: Hybrid remote in Greenwood Village, CO 80111",2027-01-02,150000.0,180000.0,False,jobspy/indeed,0
+Software Engineer,Cisco,"Milpitas, CA, USA",https://www.indeed.com/viewjob?jk=76513d7b8084fde2,"**The application window is expected to close on:** 01/04/2027++This is a hybrid role, based out of Milpitas, CA office++
+  
+  
+Meet the Team
+  
+  
+Join the Cisco Catalyst Center team, a dynamic group dedicated to transforming enterprise network management through automation and intelligence. Our team plays a critical role in simplifying complex network operations, enabling organizations to deliver seamless, secure, and scalable digital experiences. We are a collaborative and innovative team, passionate about leveraging cutting-edge technologies to drive network assurance and operational efficiency. With a culture that fosters continuous learning and growth, Network Platform team members work closely across Cisco’s broader networking and security portfolios to shape the future of intent-based networking!
+  
+  
+Your Impact
+  
+  
+You'll be a Software Engineer to work on engineering and operational improvements across Live Protect, security, Upticks operations, automation, and Cisco Cloud Control (C3) Integration with Catalyst Center. You will build and support solutions that improve security visibility, streamline operational workflows, and connect Cisco Cloud Control with Meraki Dashboard and Cisco Catalyst Center. You will use AI-assisted development practices to accelerate delivery, improve software quality, and automate repeatable tasks.
+  
+**Security and Operations:** Manage and improve Live Protect security capabilities and Upticks operational workflows. Help ensure issues are visible, investigated, and resolved effectively.
+  
+  
+
+* C3 Integration: Design and implement API-based integrations between Cisco Cloud Control, Meraki Dashboard, and Catalyst Center, supporting consistent data exchange and unified management.
+* Automation: Identify opportunities to automate operational tasks, security workflows, testing, and network management processes.
+* AI-Assisted SDLC: Apply AI-assisted development tools to improve code creation and review, streamline CI/CD, automate testing, and support maintainable software.
+* Cross-Functional Collaboration: Partner with Product Management, Network Engineering, and operations teams to translate customer and business needs into practical solutions.
+* Continuous Improvement: Explore technologies such as Generative AI and LLM-based tools to improve developer productivity, system observability, and operational effectiveness.
+
+Minimum Qualifications
+  
+  
+
+* Bachelor’s degree, combined with 3 years of related experience, or Master's in Computer Science combined with 2 years of related experience.
+* Software Engineering: Experience in Java and Python dependencies, and RESTful APIs and micro-services.
+* Operations and Security: Experience supporting security-focused systems or operational workflows, including monitoring, incident response, and process improvement.
+* Automation and SDLC: Experience automating software delivery or operational processes, including testing and CI/CD.
+* Networking: Experience with network management protocols, cloud-managed networking such as Meraki, and campus or enterprise networking such as Catalyst.
+* Project Leadership: Experience delivering technical projects and helping teams meet operational and engineering goals.
+
+Preferred Qualifications
+  
+  
+
+* AI/ML: Experience with prompt engineering, LLM integration, or applying AI tools to software and operational workflows.
+* Cloud Platforms: Experience with AWS, Azure, or GCP, particularly for networking and management integrations. .
+
+Why Cisco?
+  
+  
+At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.
+  
+Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.
+  
+We are Cisco, and our power starts with you.
+  
+  
+Message to applicants applying to work in the U.S. and/or Canada:
+  
+  
+The starting salary range posted for this position is $155,000.00 to $222,600.00 and reflects the projected salary range for new hires in this position in U.S. and/or Canada locations, not including incentive compensation\*, equity, or benefits.
+  
+Individual pay is determined by the candidate's hiring location, market conditions, job-related skillset, experience, qualifications, education, certifications, and/or training. The full salary range for certain locations is listed below. For locations not listed below, the recruiter can share more details about compensation for the role in your location during the hiring process.
+  
+  
+U.S. employees are offered benefits, subject to Cisco’s plan eligibility rules, which include medical, dental and vision insurance, a 401(k) plan with a Cisco matching contribution, paid parental leave, short and long-term disability coverage, and basic life insurance. Please see the Cisco careers site to discover more benefits and perks. Employees may be eligible to receive grants of Cisco restricted stock units, which vest following continued employment with Cisco for defined periods of time.
+  
+  
+U.S. employees are eligible for paid time away as described below, subject to Cisco’s policies:
+  
+  
+
+* 10 paid holidays per full calendar year, plus 1 floating holiday for non-exempt employees
+* 1 paid day off for employee’s birthday, paid year-end holiday shutdown, and 4 paid days off for personal wellness determined by Cisco
+* Non-exempt employees\*\* receive 16 days of paid vacation time per full calendar year, accrued at rate of 4.92 hours per pay period for full-time employees
+* Exempt employees participate in Cisco’s flexible vacation time off program, which has no defined limit on how much vacation time eligible employees may use (subject to availability and some business limitations)
+* 80 hours of sick time off provided on hire date and each January 1st thereafter, and up to 80 hours of unused sick time carried forward from one calendar year to the next
+* Additional paid time away may be requested to deal with critical or emergency issues for family members
+* Optional 10 paid days per full calendar year to volunteer
+
+For non-sales roles, employees are also eligible to earn annual bonuses subject to Cisco’s policies.
+  
+  
+Employees on sales plans earn performance-based incentive pay on top of their base salary, which is split between quota and non-quota components, subject to the applicable Cisco plan. For quota-based incentive pay, Cisco typically pays as follows:
+  
+  
+
+* .75% of incentive target for each 1% of revenue attainment up to 50% of quota;
+* 1.5% of incentive target for each 1% of attainment between 50% and 75%;
+* 1% of incentive target for each 1% of attainment between 75% and 100%; and
+* Once performance exceeds 100% attainment, incentive rates are at or above 1% for each 1% of attainment with no cap on incentive compensation.
+
+For non-quota-based sales performance elements such as strategic sales objectives, Cisco may pay 0% up to 125% of target. Cisco sales plans do not have a minimum threshold of performance for sales incentive compensation to be paid.
+  
+  
+The applicable full salary ranges for this position, by specific state, are listed below:
+  
+  
+**New York City Metro Area:**  
+$155,000.00 - $256,000.00
+  
+  
+**Non-Metro New York state& Washington state:**  
+$138,100.00 - $227,900.00
+  
+
+* For quota-based sales roles on Cisco’s sales plan, the ranges provided in this posting include base pay and sales target incentive compensation combined.
+
+\*\* Employees in Illinois, whether exempt or non-exempt, will participate in a unique time off program to meet local requirements.",2027-01-02,138100.0,256000.0,False,jobspy/indeed,0
+Junior Software Developer,Digiziva LLC,"Jackson, MS, USA",https://www.indeed.com/viewjob?jk=1010461986977518,"**Overview**
+
+As a Junior Software Developer, you’ll help build, test, and maintain applications that solve practical user and business needs. You’ll work with experienced teammates across software development and web development, contribute to Agile software development, and grow your skills through hands-on work. Your impact: By delivering reliable application updates, you help users complete tasks more smoothly and give teams dependable tools.
+
+**Duties**
+
+* Develop and maintain application features using suitable programming languages and software engineering practices.
+* Build front-end experiences and RESTful APIs (application programming interfaces); support integrations with other services.
+* Write and review tests, fix defects, and contribute to code reviews and technical documentation.
+* Use version control and CI/CD (continuous integration and continuous delivery) workflows to manage and release changes.
+* Collaborate on system design, design patterns, and scalable systems across cloud infrastructure and IT infrastructure.
+
+**Skills**
+
+* Essential: Foundational software development and application development knowledge; familiarity with JavaScript, SQL, Git, and web development concepts.
+* Essential: Understanding of Agile methods, REST (representational state transfer), APIs, software design, and version control.
+* Preferred: Exposure to Ruby on Rails, JavaScript frameworks such as React or Express, MySQL, Java, C#, Python, C, C++, VBA,.NET, Linux, AWS, Azure, microservices, scalability, and role-based access control (RBAC).
+* Preferred: Experience with GitHub or SVN (Apache Subversion), CI/CD, cloud infrastructure, and system design for system development; quantum engineering exposure is a plus.
+
+Pay: $74,500.00 - $89,800.00 per year
+
+Benefits:
+
+* AD&D insurance
+* Dental insurance
+* Health insurance
+* Life insurance
+* Vision insurance
+
+Work Location: In person",2027-01-01,74500.0,89800.0,False,jobspy/indeed,0
+Software Engineer,Control Service Company,"Lee's Summit, MO, USA",https://www.indeed.com/viewjob?jk=1cce61c543c9234e,"**Overview**
+
+Join our team as a Software Engineer and build reliable web applications that solve real user needs. You’ll contribute across software development, from front-end development to cloud infrastructure, while collaborating through Agile software development practices.
+
+Your impact: Thoughtful software design and scalable systems help users access dependable applications and services.
+
+**Responsibilities**
+
+* Design, develop, test, and maintain web applications and services using suitable programming languages and frameworks.
+* Build and integrate RESTful APIs and other APIs; apply system design, design patterns, and microservices where appropriate.
+* Support application development and IT infrastructure across cloud infrastructure, including AWS, with attention to security and scalability.
+* Collaborate in Agile teams, use version control, and contribute to CI/CD workflows.
+* Review code, troubleshoot issues, and improve software engineering practices and system reliability.
+
+**Requirements**
+
+* Experience with software engineering, software development, web development, and application development; familiarity with JavaScript and JavaScript frameworks is valuable.
+* Knowledge of REST, RESTful API design, SQL, and MySQL; Ruby on Rails, Java, Python, C, C++, or VBA may be relevant depending on project needs.
+* Familiarity with Git or GitHub; SVN experience is also useful.
+* Understanding of scalable systems, cloud infrastructure, Linux, and role-based access control (RBAC) is beneficial.
+* Agile, React Express, and quantum engineering knowledge are nice to have; candidates should be ready to apply relevant skills to evolving development needs.
+
+Pay: $80,500.00 - $97,000.00 per year
+
+Benefits:
+
+* Family leave
+* Happy hour
+* Life insurance
+* Paid sick time
+* Vision insurance
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2027-01-01,80500.0,97000.0,False,jobspy/indeed,0
+Software Engineer,Tech Lockdown,"Littleton, CO, USA",https://www.indeed.com/viewjob?jk=bc8ab92c3e79a6b8,"I'm Ben, the founder of Tech Lockdown, a bootstrapped SaaS that's been around since 2021. Customers use it to block problematic websites and apps. Think cybersecurity, but the threat is problem content.
+
+I'm looking for a software engineer to experiment with replacing me on day-to-day software dev so I can focus on marketing. The work spans fullstack web and native, and it's a mix of product work and internal optimizations like streamlining customer support.
+
+I need someone with good judgment, especially for system design and security. Ideally, you have traditional software dev experience before AI and can apply significant leverage to the judgment you've accumulated via AI-driven software dev.
+
+You'd work directly with me, in person in Littleton. This starts as a short-term contract to make sure it's a good fit, with the option to move to full-time plus equity.
+
+Pay: From $60.00 per hour
+
+Expected hours: 20.0 – 40.0 per week
+
+Benefits:
+
+* Flexible schedule
+
+Work Location: In person",2027-01-01,60.0,,False,jobspy/indeed,0
+Software Developer - C++,DIVERSIFIED TECHNOLOGY,"Bloomsburg, PA, USA",https://www.indeed.com/viewjob?jk=673ed0714cb8e7fe,"**Job Summary**
+
+As a Software Developer - C++, you’ll design, build, and maintain reliable software that supports evolving product and system needs. You’ll apply strong software engineering practices across application development, system design, and web development, collaborating with teammates through Agile software development. Your impact: thoughtful, scalable software helps users and partner teams complete their work reliably.
+
+**Duties**
+
+* Develop and maintain C++ software, applying sound software design, design patterns, and programming languages suited to each task.
+* Contribute to system design for system development, building scalable systems and supporting scalability across services and applications.
+* Create and integrate APIs, including REST (Representational State Transfer) and RESTful APIs; work with microservices and SQL (Structured Query Language) databases such as MySQL.
+* Support front-end development and JavaScript frameworks, including React and Express; Ruby on Rails experience may also be useful.
+* Collaborate in Agile teams, use version control such as Git, GitHub, or SVN (Apache Subversion), and contribute to CI/CD (continuous integration and continuous delivery) workflows.
+
+**Requirements**
+
+* Demonstrated software development and software engineering skills, including C++; experience with C, Java, Python, or VBA is also relevant.
+* Familiarity with Linux, IT infrastructure, and cloud infrastructure, including AWS (Amazon Web Services) or Azure.
+* Understanding of APIs, REST, scalable systems, design patterns, and application development; experience with web development is a plus.
+* Working knowledge of Agile practices, version control, and CI/CD; experience with Git, GitHub, or SVN is valued.
+* Exposure to RBAC (role-based access control), Ruby on Rails, JavaScript, JavaScript frameworks, React and Express, or quantum engineering is welcome.
+
+Pay: $101,000.00 - $123,000.00 per year
+
+Benefits:
+
+* Health insurance
+* Visa sponsorship
+* Vision insurance
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2027-01-01,101000.0,123000.0,False,jobspy/indeed,0
+Software Engineer,Cherokee Federal,"Tulsa, OK, USA",https://www.indeed.com/viewjob?jk=fc2e9259e3756e55,"**Job Summary**
+
+As a Software Engineer, you’ll build and improve applications that help users complete tasks reliably and efficiently. You’ll contribute across software development and web development, from front-end development to APIs and cloud infrastructure. Bring a practical approach to software design, system design for system development, and scalable systems, and collaborate through Agile software development.
+
+**Duties**
+
+* Develop, test, and maintain applications using suitable programming languages, frameworks, and design patterns.
+* Build and integrate REST (Representational State Transfer) and RESTful APIs (application programming interfaces); support microservices and SQL (Structured Query Language) data stores such as MySQL.
+* Contribute to JavaScript applications and JavaScript frameworks, including React and Express, and work with Ruby on Rails, Java, C#,.NET, Python, C, C++, and VBA where relevant.
+* Support IT infrastructure, Linux environments, and cloud infrastructure such as AWS (Amazon Web Services) and Azure; apply role-based access control (RBAC) where appropriate.
+* Use version control tools such as Git, GitHub, and SVN (Apache Subversion), and contribute to CI/CD (continuous integration and continuous delivery) workflows.
+* Your impact: Thoughtful engineering and dependable APIs help users access consistent, useful application experiences.
+
+**Qualifications**
+
+* Experience or demonstrated ability in software engineering, application development, software development, and web development.
+* Working knowledge of Agile practices, system design, scalability, and maintainable software design.
+* Familiarity with relevant programming languages, databases, APIs, version control, and cloud platforms; the specific tools used may vary by project.
+* Quantum engineering knowledge is a nice-to-have; it is not required for general software engineering work.
+
+Pay: $94,400.00 - $114,000.00 per year
+
+Benefits:
+
+* Family leave
+* Flexible spending account
+* Life insurance
+* Vision insurance
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2027-01-01,94400.0,114000.0,False,jobspy/indeed,0
+UI Developer,The Signworks of America Inc,"Hayward, CA, USA",https://www.indeed.com/viewjob?jk=3852c5d62f0f0530,"**Job Overview**
+
+As a UI Developer, you’ll build and improve responsive web applications that make digital experiences clear, accessible, and easy to use. You’ll turn wireframes and user flows into polished interfaces, collaborate across design and engineering, and help deliver reliable features through the software development life cycle (SDLC).
+
+**Your impact:** By creating intuitive, responsive interfaces, you’ll help users complete tasks more easily across devices.
+
+**Duties**
+
+* Develop front-end features using HTML, CSS, SCSS/Sass, JavaScript, TypeScript, and frameworks such as React, Redux, or Bootstrap.
+* Translate wireframes, UX needs, and data visualization concepts into responsive web design; support e-commerce and search engine optimization (SEO) needs.
+* Integrate RESTful APIs, GraphQL, SOAP, JSON, and XML web services; coordinate with back-end teams using technologies such as Java, Spring Framework, Node.js, Express.js, Python, Django, ASP.NET Core, or JSP.
+* Test and maintain web applications, applying unit testing, version control, and CI/CD practices; contribute to scalable system architecture and DevOps workflows.
+* Collaborate in Agile or Scrum teams using developer tools such as Git, GitHub, SVN, Jira, and Trello; work with databases including MySQL, PostgreSQL, Microsoft SQL Server, SQLite, and MongoDB.
+
+**Requirements**
+
+* Demonstrated front-end development and web development skills, including responsive design, JavaScript frameworks, OOP, MVC, and application development.
+* Familiarity with APIs, REST, AJAX, React Native, React Express, <US*DRIVER*LICENSE>.js, and web design concepts.
+* Experience or familiarity with Docker, Ansible, AWS, Tomcat, Jenkins, Linux, and Bash (Unix shell).
+* Exposure to Visual Studio, Drupal, and software development practices; understanding of Agile software development and scalability.
+* Ability to communicate clearly and collaborate on UI solutions; relevant experience with the listed technologies is welcome, but not every technology is required.
+
+Pay: $105,000.00 - $128,000.00 per year
+
+Benefits:
+
+* Dental insurance
+* Flexible schedule
+* Tuition reimbursement
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2027-01-01,105000.0,128000.0,False,jobspy/indeed,0
+Web UI Developer,The Signworks of America Inc,"Hayward, CA, USA",https://www.indeed.com/viewjob?jk=37616a5170aea3f0,"**Overview**
+
+As a Web UI Developer, you’ll build and improve responsive web applications that make digital experiences clear, accessible, and easy to use. You’ll turn user flows and wireframes into polished interfaces, collaborate across software development and Agile teams, and help deliver reliable features from planning through release.
+
+Your impact: By creating intuitive, responsive interfaces, you’ll help users complete tasks smoothly across devices.
+
+**Duties**
+
+* Develop and maintain front-end experiences using HTML, CSS, SCSS/Sass, JavaScript, TypeScript, and frameworks such as React, Redux, or Bootstrap.
+* Translate wireframes and UX requirements into responsive web design; support e-commerce, SEO, and data visualization needs.
+* Integrate RESTful APIs, GraphQL, SOAP, JSON, XML, and AJAX; collaborate on web services and application architecture.
+* Contribute to unit testing, version control, CI/CD, and DevOps workflows using tools such as Git, GitHub, SVN, Jenkins, Jira, and Trello.
+* Partner with developers working across back-end, database, cloud, and deployment technologies, including Java, Python, Node.js, Express.js, Django, Spring Framework, ASP.NET Core, MySQL, PostgreSQL, MongoDB, AWS, Docker, and Linux.
+
+**Qualifications**
+
+* Experience with front-end development, web development, UI implementation, responsive design projects, and software or application development.
+* Knowledge of JavaScript frameworks and OOP (object-oriented programming), MVC (model-view-controller), REST, APIs, scalability, and the software development life cycle (SDLC).
+* Familiarity with developer tools such as Visual Studio, Ansible, Tomcat, SQLite, Microsoft SQL Server, JSP, React Native, React Express, and Bash (Unix shell); exposure to Agile or Scrum is valued.
+* Additional experience with Drupal, JavaScript libraries such as <US*DRIVER*LICENSE>.js, and web design is welcome.
+
+Pay: $78,300.00 - $94,400.00 per year
+
+Benefits:
+
+* Dental insurance
+* Flexible schedule
+* Retirement plan
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2027-01-01,78300.0,94400.0,False,jobspy/indeed,0
+Software Engineer,"Gripfire, Inc.","Annapolis Junction, MD, USA",https://www.indeed.com/viewjob?jk=d36d318acc37f915,"Looking for a new and exciting position that allows for creativity in problem solving? We have many excellent positions available that are sure to provide a rewarding engineering environment. Each position is slated to be woven into teams of intelligent and innovative individuals.
+
+**Overview:**
+
+The position allows the software engineer to create code written in one or more of a variety of languages depending on the task at hand. Not all languages need to be known as specialization is fully acceptable. Additionally, growth into one or more areas is encouraged. This position is for a team of individuals that together, cover all the bases for the project. **\*NEW\*** Up to 50% telework with this position is available!
+
+**Desired Experience:**
+
+* Developing applications using Java application frameworks (i.e. Vert.X, Spring Boot)
+* Developing applications using modern JavaScript front-end frameworks (i.e. React, Angular, Vue, etc..) and/or backend run-time environment (Node.js).
+* Developing applications utilizing NoSQL (i.e. MongoDb, Elasticsearch), advanced key store (i.e. REDIS), and/or relational (i.e. Oracle, MySQL) databases.
+* **\*Bonus\*** Experience with writing Linux based scripts to facilitate application integration using a one or more appropriate server-side languages (i.e. Shell, Python, etc..)
+
+**Required Experience:**
+
+* 12 or more years of hands-on experience OR
+* Bachelors degree and 8 or more years of hands-on experience OR
+* Masters degree and 6 or more years of hands-on experience OR
+* Doctorate degree and 2 or more years of hands-on experience
+
+**Required prerequisites:**
+
+* US Citizenship
+* Active TS/SCI security clearance with polygraph
+
+Pay: $60,313.69 - $215,356.27 per year
+
+Benefits:
+
+* 401(k)
+* 401(k) matching
+* Dental insurance
+* Disability insurance
+* Flexible schedule
+* Health insurance
+* Life insurance
+* Paid time off
+* Parental leave
+* Professional development assistance
+* Referral program
+* Relocation assistance
+* Retirement plan
+* Tuition reimbursement
+* Vision insurance
+
+Work Location: In person",2027-01-01,60313.69,215356.27,False,jobspy/indeed,0
+Full-Stack Java React Software Engineer III,JPMorganChase,"Jersey City, NJ, USA",https://www.indeed.com/viewjob?jk=27cedb8ba4788b55,"**JOB DESCRIPTION**  
+  
+  
+
+We have an exciting and rewarding opportunity for you to take your software engineering career to the next level.
+
+  
+
+As a Software Engineer III at JPMorgan Chase within the Commercial & Investment Bank - Commercial Lending Team , you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support of the firm's business objectives.
+
+**Job Responsibilities**
+
+* Executes software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or breakdown technical problems
+* Creates secure and high-quality production code and maintains software components that integrate effectively with appropriate systems.
+* Leverages enterprise-authorized AI coding assist tools within the work environment to improve code quality, delivery speed, and productivity across complex deliverables (e.g., code generation/refactoring, unit test creation, documentation), while validating outputs through peer review, automated testing, and secure coding standards; contributes learnings and reusable patterns to improve broader team effectiveness.
+* Applies knowledge of tools within the Software Development Life Cycle toolchain, including enterprise-authorized AI-assisted development and automation capabilities, to improve the value realized by automation.
+* Produces architecture and design artifacts for complex applications while being accountable for ensuring design constraints are met by software code development
+* Gathers, analyzes, synthesizes, and develops visualizations and reporting from large, diverse data sets in service of continuous improvement of software applications and systems
+* Proactively identifies hidden problems and patterns in data and uses these insights to drive improvements to coding hygiene and system architecture
+
+**Required qualifications, capabilities, and skills**
+
+* Formal training or certification on software engineering concepts and 3+ years applied experience
+* Hands-on practical experience in application development, testing and operational stability using Java, Spring Boot, RESTful API, TypeScript, React.js technologies
+* Experience with asynchronous messaging systems such as Kafka
+* Hands-on practical experience in system design, application development, testing, and operational stability
+* Experience in developing, debugging, and maintaining code in a large corporate environment with one or more modern programming languages and database querying languages
+* Hands-on experience using enterprise-authorized AI-assisted software development tools within the work environment (e.g., for coding, test creation, troubleshooting, or documentation) with demonstrated ability to critically evaluate, validate, and refine AI-generated outputs for correctness, performance, and security.
+* Understanding of responsible AI use in engineering workflows, including data sensitivity considerations, secure handling of inputs/outputs, and adherence to resiliency and security expectations; ability to guide peers on safe and effective usage within team practices.
+* Overall knowledge of the Software Development Life Cycle
+* Solid understanding of agile methodologies such as CI/CD, Application Resiliency, and Security
+
+**Preferred qualifications, capabilities, and skills**
+
+* Familiarity with modern front-end technologies
+* Experience with event-driven architectures, Micro Frontend (MFE) applications, and cloud-native development is a plus.
+* Exposure to cloud technologies such as AWS
+
+**ABOUT US**  
+  
+  
+
+JPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.
+
+We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.
+
+We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.
+
+JPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans
+
+  
+  
+**ABOUT THE TEAM**
+  
+  
+J.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",2027-01-01,137750.0,185000.0,False,jobspy/indeed,0
+Full Stack Java Engineer - Associate,Deutsche Bank,"Cary, NC, USA",https://www.indeed.com/viewjob?jk=d157ea71c30dc092,"**Job Description:**
+--------------------
+
+**Job Title** Full Stack Java Engineer
+
+**Corporate Title** Associate
+
+**Location** Cary, NC
+
+**Who we are:**
+
+***In short – an essential part of Deutsche Bank’s technology solution, developing applications for key business areas.***
+
+***Our Technologists drive Cloud, Cyber and business technology strategy while transforming it within a robust, hands-on engineering culture. Learning is a key element of our people strategy, and we have a variety of options for you to develop professionally. Our approach to the future of work champions flexibility and is rooted in the understanding that there have been dramatic shifts in the ways we work.***
+
+***Having first established a presence in the Americas in the 19th century, Deutsche Bank opened its US technology center in Cary, North Carolina in 2009. Learn more about us*** ***here*** ***.***
+
+**Overview**
+
+*Deutsche Bank’s Corporate Bank division is a leading provider of cash management, trade finance and securities finance; we complete green-field projects that deliver the best Corporate Bank - Securities Services products in the world. At Deutsche Bank’s Corporate Bank division, you will be part of a cross-functional agile team developing high-impact applications within the Enterprise Risk Technology space. You will drive innovation by building modern software solutions using the latest technologies and practices. As a software developer, your contributions will directly shape scalable, reliable services that support the Bank’s core infrastructure. You will engage throughout the full software lifecycle, collaborating with diverse teams and influencing architectural decisions.*
+
+**What We Offer You**
+
+* A diverse and inclusive environment that embraces change, innovation, and collaboration
+* A hybrid working model, allowing for in-office / work from home flexibility, generous vacation, personal and volunteer days
+* Employee Resource Groups support an inclusive workplace for everyone and promote community engagement
+* Competitive compensation packages including health and wellbeing benefits, retirement savings plans, parental leave, and family building benefits
+Educational resources, matching gift and volunteer programs  
+
+**What You’ll Do**
+
+* Design, develop, and maintain scalable full-stack applications using Java, RESTful APIs, JavaScript, ReactJS, and data-grid UI frameworks, leveraging Kubernetes and OpenShift platforms
+* Develop and integrate responsive front-end interfaces with Java-based backend services and microservices to deliver reliable, high-performance risk technology solutions
+* Apply test-driven development (TDD), behavior-driven development (BDD), and automated testing practices to build high-quality, maintainable, and reliable software
+* Collaborate with business analysts, quality assurance engineers, and developers to translate business requirements into effective technical solutions
+* Contribute to continuous integration and continuous deployment (CI/CD) pipelines, supporting automated builds, testing, deployments, and production stability
+Participate in Agile development ceremonies, code reviews, and technical discussions while applying software engineering best practices throughout the development lifecycle  
+
+**Skills You’ll Need**
+
+* Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent practical experience in software development
+* Proficiency in Java, object-oriented programming, and full-stack development using JavaScript, ReactJS, RESTful APIs, and relational databases such as Oracle and PL/SQL
+* Experience developing and deploying cloud-based applications and microservices, preferably using Google Cloud Platform (GCP), Kubernetes, or OpenShift
+* Hands-on experience with TDD, automated testing, version control (Git), and CI/CD practices, with familiarity with Agile methodologies such as Scrum or Kanban
+Ability to leverage AI-powered development tools to enhance productivity, streamline workflows, and solve technical challenges while applying critical judgment and ensuring responsible use of data and AI-generated outputs  
+
+**Skills That Will Help You Excel**
+
+* Strong problem-solving and communication skills, with the ability to collaborate effectively across engineering, product, and business teams
+* Knowledge of BDD, automated testing frameworks, and living documentation practices
+* Exposure to NoSQL databases, event streaming technologies such as Kafka, or distributed data processing platforms
+* Understanding of modern software architecture principles, including microservices, Domain-Driven Design (DDD), and event-driven architecture
+Commitment to clean code, continuous learning, knowledge sharing, and contributing to a collaborative engineering culture  
+
+**Expectations**
+
+It is the Bank’s expectation that employees hired into this role will work in the Cary office in accordance with the Bank’s hybrid working model.
+
+Deutsche Bank provides reasonable accommodations to candidates and employees with a substantiated need based on disability and/or religion.
+
+The salary range for this position in Cary is $85,000 to $118,000. Actual salaries may be based on a number of factors including, but not limited to, a candidate’s skill set, experience, education, work location and other qualifications. Posted salary ranges do not include incentive compensation or any other type of remuneration.
+
+**Deutsche Bank Benefits**
+
+At Deutsche Bank, we recognize that our benefit programs have a profound impact on our colleagues. That’s why we are focused on providing benefits and perks that enable our colleagues to live authentically and be their whole selves, at every stage of life. We provide access to physical, emotional, and financial wellness benefits that allow our colleagues to stay financially secure and strike balance between work and home. Click here to learn more!
+
+Learn more about your life at Deutsche Bank through the eyes of our current employees: https://careers.db.com/life
+
+The California Consumer Privacy Act outlines how companies can use personal information. If you are interested in receiving a copy of Deutsche Bank’s California Privacy Notice please email HR.Direct@DB.com .
+
+**#LI-HYBRID**
+
+We strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.
+
+Together we share and celebrate the successes of our people. Together we are Deutsche Bank Group.
+
+We welcome applications from all people and promote a positive, fair and inclusive work environment.
+
+Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law. Click these links to view Deutsche Bank’s Equal Opportunity Policy Statement and the following notices: EEOC Know Your Rights ; Employee Rights and Responsibilities under the Family and Medical Leave Act ; and Employee Polygraph Protection Act .",2027-01-01,85000.0,118000.0,False,jobspy/indeed,0
+Software Engineer,"Quest Defense Systems & Solutions, Inc.","Blue Ash, OH, USA",https://www.indeed.com/viewjob?jk=80c9e1371ed2d3e6,"**Overview**
+
+Join our software engineering team to design, build, and maintain reliable applications and web services. You’ll contribute across the software development lifecycle, from system design and application development to testing and deployment. We value practical problem-solving, thoughtful software design, and collaboration in an Agile environment.
+
+**Responsibilities**
+
+* Develop and maintain web applications, services, and RESTful APIs using suitable programming languages and frameworks.
+* Design scalable systems and microservices, applying established design patterns and sound system design practices.
+* Collaborate with product and engineering partners through Agile software development, code reviews, and version control workflows.
+* Build and maintain CI/CD processes and work with cloud infrastructure, IT infrastructure, and Linux environments.
+* Your impact: Delivering dependable, scalable software helps users access consistent application features and services.
+
+**Qualifications**
+
+* Experience in software engineering, software development, web development, and application development.
+* Familiarity with REST, APIs, SQL, MySQL, JavaScript, and JavaScript frameworks; React Express or Ruby on Rails experience is useful.
+* Understanding of Agile practices, Git or GitHub, CI/CD, version control, software design, and scalability.
+* Knowledge of cloud infrastructure, microservices, Linux, and role-based access control (RBAC) is beneficial.
+* Additional experience with Java, Python, C, C++, VBA, or quantum engineering is welcome; candidates need not know every listed language or technology.
+
+Pay: $91,000.00 - $110,000.00 per year
+
+Benefits:
+
+* 401(k) matching
+* Disability insurance
+* Free parking
+* Health savings account
+
+Application Question(s):
+
+* Please provide your email & phone number for future communication.
+
+Work Location: In person",2026-12-31,91000.0,110000.0,False,jobspy/indeed,0
+Junior Software Developer,"Hilltop Tech, Inc.","Spring, TX, USA",https://www.indeed.com/viewjob?jk=cad07ea3cd0f6a5a,"**Overview**
+
+Join a collaborative software team as a Junior Software Developer and help build, test, and improve web applications. You’ll contribute to application development across the software development lifecycle, learn from experienced teammates, and grow your software engineering skills through practical work. Your impact: By helping deliver reliable features and APIs, you make useful digital tools easier for customers and colleagues to use.
+
+**Duties**
+
+* Develop and maintain web applications using suitable programming languages and frameworks, such as JavaScript, Ruby on Rails, Python, or Java.
+* Support front-end development and server-side work, including RESTful API development and SQL queries for MySQL databases.
+* Participate in Agile software development, including planning, code reviews, testing, and iterative delivery.
+* Apply software design, system design for system development, design patterns, and microservices principles to support scalable systems.
+* Use version control and CI/CD workflows with tools such as Git, GitHub, or SVN; contribute to deployments on AWS, Azure, or other cloud infrastructure.
+
+**Qualifications**
+
+* Essential: Foundational software development experience or project work; familiarity with at least one programming language and version control.
+* Essential: Understanding of web development, APIs, REST, SQL, and core software engineering practices.
+* Preferred: Exposure to JavaScript frameworks, React, Express, Linux, IT infrastructure, and cloud infrastructure.
+* Additional exposure to C, C++, VBA, RBAC (role-based access control), or quantum engineering is welcome, but not required.
+* Curiosity, clear communication, and a willingness to learn Agile methods and build knowledge of scalability.
+
+Pay: $71,300.00 - $86,000.00 per year
+
+Benefits:
+
+* AD&D insurance
+* Dental insurance
+* Health insurance
+* Vision insurance
+
+Work Location: In person",2026-12-31,71300.0,86000.0,False,jobspy/indeed,0
+Junior Software Engineer,"Belay Technologies, Inc","Fort Meade, MD, USA",https://www.indeed.com/viewjob?jk=57e31cc0006bf9c5,"**Belay Technologies has been voted Baltimore Business Journal's (BBJ) Best Places to Work 2019, runner up in 2020 and a finalist in 2021!**  
+  
+Belay Technologies is seeking a Software Engineer to join our intel team. This role will be on a fast-moving software engineering team supporting a microservice ecosystem with several UIs. Project management is done using feature driven development. The team is highly collaborative, and engineers are encouraged to help drive system design. The candidate will be working with mission very closely and interacting with customers daily.  
+  
+**Responsibilities:**
+
+* Develop and maintain Java microservice web applications
+* Work closely with tech lead on technical decisions and product roadmap
+* Resolve challenging software engineering design problems
+* Interact with the customer to resolve issues and propose new features
+* Support testing and deployment of production applications
+
+  
+**Candidates should have the following qualifications:**
+
+* TS/SCI Clearance with polygraph
+* Experience with design, debugging, and problem solving with Java
+* Experience with RESTful web applications
+* Experience with Spring Boot
+* Experience interacting with MongoDB or similar database technology
+* Experience with Automated testing
+
+  
+**Candidates are desired to have the following skills:**
+
+* Full stack experience including UI development with JavaScript (Vue.js)
+* Experience with Kafka
+* Excellent written and verbal communication skills
+* Experience with Linux administration
+* Experience with automated build tools, continuous integration, and continuous deployment
+
+  
+**Perks and Benefits:**
+
+* 8 weeks paid leave - 4 weeks of personal leave, 3 Yay! days, take off on your birthday,11 paid holidays and optional leave up to 6 days through Belay's volunteer program
+* 10% matching in 401(k) contributions vested on day one
+* $5,000 annual training/tuition
+* Student Loan Repayment Program
+* 100% company-funded HSA
+* Rich medical coverage (100% coinsurance)
+* Dental coverage including orthodontia
+* Up to $420,000 in life insurance, premiums 100% company funded
+* Amazon Prime, gym reimbursement, monthly lunches, games and prizes
+* Pet adoption program, generous referral bonus program, fun events, and more!
+
+  
+At Belay, we are committed to creating an environment where you can thrive both professionally and personally. We believe in transparency and fairness in compensation. Several factors influence final salary including, but not limited to, geographic location, Federal Government contract labor categories and contract wage rates, relevant prior work experience, education, specific skills and competencies and certifications. Belay offers a competitive total compensation package that includes benefits and perks, a flexible work-life balance, and career development.  
+  
+Salary Range: $70,000 to $190,000  
+  
+*Belay Technologies is a certified Service-Disabled Veteran-Owned Small Business located in Columbia, Maryland (Baltimore/Washington area). Belay Technologies specializes in systems automation and full stack development. Belay Technologies provides leading technology and engineering solutions to the DoD, as well as state-of-the-art commercial products. We hire software engineers, web designers, test engineers, systems engineers, systems administrators, database engineers and other tech services. We are an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national origin, gender, sexual orientation, gender identity, age, physical or mental disability, genetic factors, military/veteran status or other characteristics protected by law.*  
+
+KGsCADPg05",2026-12-31,70000.0,190000.0,False,jobspy/indeed,0
+Software Engineer,American Express,"Phoenix, AZ, USA",https://www.indeed.com/viewjob?jk=699a1564d0f8d6df,"American Express Travel Related Services Company, Inc. seeks Software Engineer to serve as a core member of an engineering team to develop digital and automated solutions for our customers.
+
+  
+
+Position requires a Bachelor’s degree in Computer Science, Engineering, Information Systems, or a related STEM field, followed by 5 years of progressively responsible experience with software design, development, testing, and implementation. Experience must include: 1 year with code review, CSS, Eclipse, HTML, Java, JavaScript, JQuery, JSON, object-oriented analysis and design, PL/SQL, relational databases, REST, SOAP, software version control systems, Web Services, and XML. Telecommuting is available up to 2 days per week.
+
+Job Location: Phoenix, AZ
+
+  
+
+At American Express, our culture is built on a 175-year history of innovation, shared values and Leadership Behaviors, and an unwavering commitment to back our customers, communities, and colleagues. From delivering differentiated products to providing world-class customer service, we operate with a strong risk mindset, ensuring we continue to uphold our brand promise of trust, security, and service.
+
+As part of Team Amex, you’ll experience our powerful backing with comprehensive support for your holistic well-being and many opportunities to learn new skills, develop as a leader, and grow your career. Here, your voice and ideas matter, your work makes an impact, and together, you will help us define the future of American Express.
+
+  
+
+We back you with benefits that support your holistic well-being so you can be and deliver your best. This means caring for you and your loved ones' physical, financial, and mental health, as well as providing the flexibility you need to thrive personally and professionally:
+
+* Competitive base salaries
+* Bonus incentives
+* 6% Company Match on retirement savings plan
+* Free financial coaching and financial well-being support
+* Comprehensive medical, dental, vision, life insurance, and disability benefits
+* Flexible working model with hybrid, onsite or virtual arrangements depending on role and business need
+* 20+ weeks paid parental leave for all parents, regardless of gender, offered for pregnancy, adoption or surrogacy
+* Free access to global on-site wellness centers staffed with nurses and doctors (depending on location)
+* Free and confidential counseling support through our Healthy Minds program
+* Career development and training opportunities
+
+For a full list of Team Amex benefits, visit our Colleague Benefits Site .
+
+American Express is an equal opportunity employer and makes employment decisions without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran status, disability status, age, or any other status protected by law. American Express will consider for employment all qualified applicants, including those with arrest or conviction records, in accordance with the requirements of applicable state and local laws, including the California Fair Chance Act, the Los Angeles County Fair Chance Ordinance for Employers, and the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance. For positions covered by federal and/or state banking regulations, American Express will comply with such regulations as it relates to the consideration of applicants with criminal convictions.
+
+  
+
+We back our colleagues with the support they need to thrive, professionally and personally. That's why we have Amex Flex, our enterprise working model that provides greater flexibility to colleagues while ensuring we preserve the important aspects of our unique in-person culture. Depending on role and business needs, colleagues will either work onsite, in a hybrid model (combination of in-office and virtual days) or fully virtually.
+
+  
+
+US Job Seekers - Click to view the “ Know Your Rights ” poster. If the link does not work, you may access the poster by copying and pasting the following URL in a new browser window: https://www.eeoc.gov/poster.",2026-12-31,119813.0,174750.0,False,jobspy/indeed,0
+Software Engineer Hybrid,Cisco,"Research Triangle Park, NC, USA",https://www.indeed.com/viewjob?jk=19c116734af9d803,"**The application window is expected to close on:** 01/25/2027Meet the Team
+  
+  
+We develop software consistent with Cisco ‘Design Thinking Principles’ with a focus on simplification and UX (User Experience) at its core, using secure coding practices, ensuring user privacy, and following software development best practices. Partners with other teams including design and product management to create the right solution for the customers. Creates technical design documentation to be used by the team as well as contributing to user documentation to be used by end users. Debugs and addresses software issues during development and in production systems to support customers. Brings new ideas for product innovation and helps improve software development processes.
+  
+  
+Your Impact
+  
+  
+
+* Technical Leadership: Lead medium-sized features and end-to-end projects from technical design through completion, contributing to the software engineering roadmap and driving holistic results.
+* Engineering Excellence: Write clean, functional code and unit tests independently; optimize scale, velocity, and reliability through thorough code reviews and threat modeling.
+* Operational Ownership: Maintain and enhance solutions by resolving complex errors, monitoring production environments, serving as an on-call escalation point, and leading root cause analysis (RCA) postmortems.
+* Strategic Collaboration: Partner with cross-functional stakeholders to gather requirements, coordinate project estimates, and track milestones to ensure deliverables meet user specifications.
+* Product Innovation: Apply product sense—including market awareness and competitive analysis—to identify opportunities for multi-product integration and improve overall customer value.
+* Mentorship& Growth: Act as a technical resource and mentor for junior engineers, sharing knowledge through formal presentations, blogs, and technical guidance.
+* Process Improvement: Identify and recommend enhancements to the software development lifecycle (SDLC) and agile engineering best practices.
+
+**Minimum Qualifications:**  
+
+* Bachelors degree with 7 years of related experience, Masters degree with 4 years of related experience, PhD with 1 year of related experience, or 10 years plus years of experience in the related domain.
+* Solid conceptual and practical knowledge in the primary technical job family and knowledge of related technical job families, with experience working across a range of technologies.
+* Ability to write functional, clean code and unit tests independently without guidance.
+
+**Preferred Qualifications:**  
+
+* Proven experience mentoring peers or junior team members and acting as a technical resource for colleagues with less experience.
+* Experience leading medium-sized features from technical design through completion or leading projects end-to-end through delegation and review.
+* Demonstrated ability to identify and recommend improvements to the software development lifecycle (SDLC) and best practices in agile engineering.
+
+Why Cisco?
+  
+  
+At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint.
+  
+Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere.
+  
+We are Cisco, and our power starts with you.
+  
+  
+Message to applicants applying to work in the U.S. and/or Canada:
+  
+  
+The starting salary range posted for this position is $139,300.00 to $203,600.00 and reflects the projected salary range for new hires in this position in U.S. and/or Canada locations, not including incentive compensation\*, equity, or benefits.
+  
+Individual pay is determined by the candidate's hiring location, market conditions, job-related skillset, experience, qualifications, education, certifications, and/or training. The full salary range for certain locations is listed below. For locations not listed below, the recruiter can share more details about compensation for the role in your location during the hiring process.
+  
+  
+U.S. employees are offered benefits, subject to Cisco’s plan eligibility rules, which include medical, dental and vision insurance, a 401(k) plan with a Cisco matching contribution, paid parental leave, short and long-term disability coverage, and basic life insurance. Please see the Cisco careers site to discover more benefits and perks. Employees may be eligible to receive grants of Cisco restricted stock units, which vest following continued employment with Cisco for defined periods of time.
+  
+  
+U.S. employees are eligible for paid time away as described below, subject to Cisco’s policies:
+  
+  
+
+* 10 paid holidays per full calendar year, plus 1 floating holiday for non-exempt employees
+* 1 paid day off for employee’s birthday, paid year-end holiday shutdown, and 4 paid days off for personal wellness determined by Cisco
+* Non-exempt employees\*\* receive 16 days of paid vacation time per full calendar year, accrued at rate of 4.92 hours per pay period for full-time employees
+* Exempt employees participate in Cisco’s flexible vacation time off program, which has no defined limit on how much vacation time eligible employees may use (subject to availability and some business limitations)
+* 80 hours of sick time off provided on hire date and each January 1st thereafter, and up to 80 hours of unused sick time carried forward from one calendar year to the next
+* Additional paid time away may be requested to deal with critical or emergency issues for family members
+* Optional 10 paid days per full calendar year to volunteer
+
+For non-sales roles, employees are also eligible to earn annual bonuses subject to Cisco’s policies.
+  
+  
+Employees on sales plans earn performance-based incentive pay on top of their base salary, which is split between quota and non-quota components, subject to the applicable Cisco plan. For quota-based incentive pay, Cisco typically pays as follows:
+  
+  
+
+* .75% of incentive target for each 1% of revenue attainment up to 50% of quota;
+* 1.5% of incentive target for each 1% of attainment between 50% and 75%;
+* 1% of incentive target for each 1% of attainment between 75% and 100%; and
+* Once performance exceeds 100% attainment, incentive rates are at or above 1% for each 1% of attainment with no cap on incentive compensation.
+
+For non-quota-based sales performance elements such as strategic sales objectives, Cisco may pay 0% up to 125% of target. Cisco sales plans do not have a minimum threshold of performance for sales incentive compensation to be paid.
+  
+  
+The applicable full salary ranges for this position, by specific state, are listed below:
+  
+  
+**New York City Metro Area:**  
+$167,700.00 - $282,000.00
+  
+  
+**Non-Metro New York state& Washington state:**  
+$149,100.00 - $250,900.00
+  
+
+* For quota-based sales roles on Cisco’s sales plan, the ranges provided in this posting include base pay and sales target incentive compensation combined.
+
+\*\* Employees in Illinois, whether exempt or non-exempt, will participate in a unique time off program to meet local requirements.",2026-12-31,139300.0,250900.0,False,jobspy/indeed,0
+Front End Software Engineer,AITX,"St. Louis, MO, USA",https://www.indeed.com/viewjob?jk=792091f4a95b5081,"Job Summary  
+  
+The Front End Software Engineer is responsible for designing, developing, enhancing, and supporting user-facing applications and interfaces across AITX’s FleetAX and Shop Platform environments. This role focuses on creating intuitive, responsive, and maintainable digital experiences that support fleet management, repair shop operations, and other business processes. This position works closely with software engineers, architects, analysts, and business stakeholders to translate business and user needs into effective front-end solutions. The Front End Software Engineer supports the software development lifecycle with an emphasis on user interface development, usability, application integration, testing, and continuous improvement.
+
+Job Duties
+
+Front-End Development
+
+* Design, develop, test, and maintain user-facing functionality for FleetAX, Shop Platform, and related applications.
+* Build responsive, accessible, and reusable front-end components.
+* Translate functional requirements and interface designs into effective application experiences.
+* Enhance and modernize existing interfaces to improve usability, performance, and maintainability.
+
+UI/UX & Application Design
+
+* Develop intuitive workflows and interfaces that support operational and business processes.
+* Apply consistent UI/UX standards across FleetAX and Shop Platform applications.
+* Collaborate with stakeholders to understand user needs and identify opportunities to simplify application workflows.
+* Support prototypes, interface concepts, and design improvements for new and existing functionality.
+
+Application Integration & Testing
+
+* Integrate front-end functionality with APIs, backend services, databases, and related systems.
+* Participate in unit, integration, usability, and regression testing.
+* Troubleshoot and resolve front-end defects, compatibility issues, and application performance concerns.
+* Support application releases, deployments, and post-deployment validation.
+
+Technical Standards & Documentation
+
+* Follow established development, security, accessibility, testing, and change-management standards.
+* Maintain technical documentation for front-end components, application functionality, and significant changes.
+* Write clean, efficient, secure, and maintainable code.
+* Support application reliability, performance, scalability, and consistent user experiences.
+
+Collaboration & Continuous Improvement
+
+* Partner with Technology teams and business stakeholders throughout design and development.
+* Participate in technical design discussions, code reviews, and application planning.
+* Identify opportunities to improve usability, performance, development practices, and application functionality.
+* Evaluate front-end technologies and approaches that support evolving FleetAX, Shop Platform, and business needs.
+
+Education and Experience
+
+* Bachelor’s degree in Computer Science, Software Engineering, Information Technology, Web Development, or a related field preferred; equivalent education and relevant experience may be considered.
+* 3-5 years' experience with front end development
+* Professional front-end, web, or application development experience preferred.
+* Experience developing modern, responsive, user-focused web applications and interfaces.
+* Experience with HTML, CSS, JavaScript or TypeScript, and modern front-end frameworks such as React, Angular, or comparable technologies preferred.
+* Experience integrating front-end applications with RESTful APIs, backend services, and enterprise systems.
+* Working knowledge of source control, testing, debugging, accessibility, and responsive design practices.
+* Experience supporting enterprise, fleet management, repair, transportation, or other operational applications is a plus.
+
+Job Requirements
+
+* Strong understanding of front-end development principles, responsive design, UI/UX concepts, and application architecture.
+* Ability to develop intuitive, reliable, accessible, and maintainable user interfaces.
+* Strong analytical, troubleshooting, and problem-solving skills.
+* Ability to translate business and user requirements into effective digital experiences.
+* Strong attention to detail with a focus on usability, consistency, performance, and software quality.
+* Effective communication and collaboration skills across technical and business teams.
+* Ability to manage multiple priorities and adapt to evolving technologies and business requirements.
+
+This is a general description of the Duties, Responsibilities and Qualifications required for this position. Physical, mental, sensory, or environmental demands may be referenced to communicate the way this position traditionally is performed. Whenever necessary to provide individuals with disabilities an equal employment opportunity, AITX will consider reasonable accommodation that might involve varying job requirements and/or changing the way this job is performed, provided that such accommodation does not pose an undue hardship.",2026-12-31,130000.0,150000.0,False,jobspy/indeed,0
+Founding Embedded Engineer,HeardTag,"Bozeman, MT, USA",https://www.indeed.com/viewjob?jk=cab09c1e730cda7f,"HeardTag is building a solar ear tag for cattle with GPS, a speaker, a motion sensor, and Bluetooth. It is designed to hold and move cattle with our patent-pending cue. A mother collar, worn by one animal in the herd, links the tags to our app. Feedlot screening is complete, and 2027 is our first season on pasture.
+
+There are two founders. Jimmy Baker builds the technology. Tony Kratovil runs cattle, and has managed 2,500 head across three states. You would be the first engineer we hire.
+
+You would own the firmware on the tag and the collar, and you would be our engineer in the room with the outside firm that designs the boards and the manufacturer that builds them. The core control code exists in C and is tested on a laptop against a Python reference. Early tag firmware compiles for the nRF52840 and has not yet run on a board. The Bluetooth link between tag and collar and the collar firmware are yours to design and write. Jimmy runs the backend, which is Python and FastAPI, and you would agree the data format with him.
+
+**What you will do**
+
+* Get the first tags working on development boards, then on our own boards as they arrive.
+* Design and write the Bluetooth link between tag and collar, including stored reports, settings sent to the tag, and signed firmware updates.
+* Write the collar firmware that carries herd data to the backend.
+* Measure what every part of the tag draws, and make it run on the power a small solar cell collects on an animal's ear.
+* Review schematics, layouts, and test results from the design firm, and tell us when something is not ready.
+* Write the factory test firmware, and work with the manufacturer through the first builds.
+* Go to the ranch, put tags on cattle with Tony, and fix what fails.
+
+**What we are looking for**
+
+* You have written C firmware for a battery-powered or solar-powered device that shipped and worked in the field.
+* You have built a Bluetooth Low Energy product on Nordic nRF52 chips or something close to them, and you can explain how you chose the radio settings.
+* You have measured sleep current and energy use on real hardware, and brought them down.
+* You can read a schematic, bring up a new board, and find out whether a fault is in the hardware or the firmware.
+* You are willing to work outdoors around cattle in all weather. You do not need ranch experience.
+
+It helps if you have worked with GPS receivers, cellular or satellite modems, Zephyr, FCC testing, or a contract manufacturer. We do not expect all of these.
+
+Location: Bozeman, Montana, in person, with trips to ranches in Montana and Wyoming.
+
+Pay: $130,000 to $160,000 a year, plus equity. This is a full-time job.
+
+To apply: Email jimmy@heardtag.com with your resume and a few sentences about a device you shipped and what went wrong with it in the field. If you would like to talk first, reach Tony Kratovil at tony@heardtag.com. Applications are open until the job is filled.
+
+HeardTag is an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other status protected by law.
+
+Pay: $130,000.00 - $160,000.00 per year
+
+Work Location: In person",2026-12-31,130000.0,160000.0,False,jobspy/indeed,0
+SW Engineer,Visa,"Foster City, CA, USA",https://www.indeed.com/viewjob?jk=90720dadd972166c,"**About Us**  
+Visa is a world leader in payments technology, facilitating transactions between consumers, merchants, financial institutions and government entities across more than 200 countries and territories, dedicated to uplifting everyone, everywhere by being the best way to pay and be paid.
+
+At Visa, you'll have the opportunity to create impact at scale — tackling meaningful challenges, growing your skills and seeing your contributions impact lives around the world.
+
+Join Visa and do work that matters – to you, to your community, and to the world. Progress starts with you.
+
+**Job Description**
+
+Role Summary:
+
+As a Software Engineer, you will be part of our Enterprise Risk Solutions team to help design, enhance and build our transactional Fraud detection engine in an agile development environment. You will work with colleagues, who will support and challenge you daily. You will be part of teams tasked with multiple projects building full stack development of real-time transactional services, REST services API and Container based services that are highly functional, distributed, secure, scalable and resilient. We believe in self managing Agile teams who build products end to end focusing on unit testing, code reviews and continuous integration for excellent code quality. You will see the code written and moved to production within just a few days, to then be used by a huge customer base including Facebook, Nike, FedEx, Apple to name a few.  
+  
+Some of Your Key Responsibilities:  
+Our engineers do more than just write code:
+
+* You’ll help our customers achieve their real goals by understanding their requirements and how they respond to their business needs.
+* You’ll use technologies that include Java, REST, NoSQL, Docker and more.
+* You will analyze business requirements and architect a solution that is robust and scalable along with providing technical documentation of solution.
+* You’ll leverage on new technologies to build the next generation of Risk Services- You’ll leverage on data science like Big Data, Machine Learning algorithms.
+* You’ll use GenAI and Skill to build and ship new features in a fast-paced environment.
+* You have the work and academic experience that will demonstrate proficiency and ease with programming languages, code quality initiatives, scripting languages and operating systems.
+* Your DNA would include following and creating software best practices and processes.
+* You have excellent communication and interpersonal skills and above all, you are a team player!
+
+All Visa roles require digital fluency, including the ability to work with emerging technologies such as Generative AI tools (e.g. ChatGPT, Microsoft Copilot) to support everyday work.
+
+Visa requires at least 3 days in office, expectations of these days will be confirmed by your Hiring Manager.
+
+**Qualifications**
+
+Basic Qualification:
+
+* Bachelor's degree, OR 3+ years of relevant work experience.
+
+Preferred Qualifications:
+
+* 4 or more years of relevant work experience.
+* You have a Bachelor’s Degree or higher in Computer Science or related fields.
+* You have solid knowledge of Java or similar OO languages backed by significant academic or internship work.
+* You have strong understanding of REST APIs, JSON.
+* You have strong understanding of AI, LLMs, Generative and Agentic AI technologies.
+* You have exposure to data science like Big Data, and AI/Machine Learning.
+* You are familiar with Agile development methodology, TDD, Continuous Integration and Continuous Delivery, utilizing technologies such as GIT, Maven, Jenkins, Chef, Sonar, Junit.
+* Exposure to container based technologies such as Docker is a plus.
+* We count on your curiosity and creativity when working with your partners to create innovative solutions.
+* While you’ll have the skill to see and understand the big picture, you’re able to stay focused on the task at hand to achieve immediate goals.
+
+**Information for US Applicants**
+
+For roles located in the US, the estimated salary range for this position is $101,800.00 to $ 158,100.00 USD per year, which may include potential sales incentive payments (if applicable). Salary may vary depending on job-related factors which may include knowledge, skills, experience, and location. In addition, this position may be eligible for bonus and equity.Visa has a comprehensive benefits package for which this position may be eligible that includes Medical, Dental, Vision, 401(k), FSA/HSA, Life Insurance, Paid Time Off, and Wellness Program.
+
+**Work Hours**
+
+Varies upon the needs of the department.
+
+**Travel Requirements**
+
+This position requires travel 5-10% of the time.
+
+**Mental/Physical Requirements**
+
+This position will be performed in an office setting. The position will require the incumbent to sit and stand at a desk, communicate in person and by telephone, frequently operate standard office equipment, such as telephones and computers.
+
+**Visa is an EEO Employer**
+
+Qualified applicants will receive consideration for employment without regard to race, color religion, sex, national origin, sexual orientation, gender identity, disability or protect veteran status. Visa will also consider for employment qualified applicants with criminal histories in a manner consistent with the EEOC guidelines and applicable local law.",2026-12-31,101800.0,158100.0,False,jobspy/indeed,0
+Industrial Automation Controls Engineer — Wire & Cable Manufacturing,Prysmian USA,"Willimantic, CT, USA",https://www.indeed.com/viewjob?jk=43421fb5aa77aacb,"**Shape the systems that power and connect the world**
+------------------------------------------------------
+
+At Prysmian, a global frontrunner in cable solutions for energy and telecommunications, we build the infrastructure that keeps cities lit and data flowing. Our portfolio spans underground and submarine transmission systems, medium and low voltage products for construction and infrastructure, and a full suite of optical fiber, copper, and connectivity for voice, video, and data. With a workforce of 30,000 colleagues across more than 50 countries, your work will ripple across industries and continents.
+
+### **The role**
+
+As the Controls Engineer, you own the PLC and computer software that drives our production equipment. Your week blends hands-on troubleshooting with strategic project work, collaborating with maintenance, engineering, and external partners to maximize uptime and performance on wire and cable manufacturing assets.
+
+### **A day in the life**
+
+* Walk the line with maintenance, dig into PLC logic, and verify backups before the shift ramps up.
+* Break down complex electrical schematics to the component level to isolate root causes and return machines to service.
+* Refine and debug control logic for machine control, implement design updates, and test improvements on AC and DC drive systems.
+* Coordinate vendors and outside engineering/contractors for installations, upgrades, and outsourced repairs of critical electronic components.
+* Advance projects from concept through startup, managing costs, safety, procurement, and approvals along the way.
+* Support the Engineering & Maintenance Manager with inputs for the annual capital and expense budget.
+* Harden our plant-floor network communications, and make sure program archives and sufficient backup copies are secured.
+
+### **What you will tackle**
+
+* Build deep process and equipment expertise in wire and cable operations.
+* Provide technical guidance to maintenance for electrical/electronic systems.
+* Use programming terminals to diagnose PLC failures and identify improvement opportunities.
+* Direct electricians in troubleshooting, repair, and programming of AC/DC drive systems.
+* Leverage electrical test instruments and computer-based diagnostics to resolve issues quickly.
+* Manage external electrical engineering, construction, and consulting resources.
+* Oversee outsourced repair activities for high-value electronic components.
+* Develop, modify, and debug machine control logic across PLC/HMI and related software.
+
+### **Qualifications**
+
+* Bachelor’s in Electrical or Electrical/Electronics Engineering; an Associate degree in Electrical/Electronics is also considered.
+* 5+ years in manufacturing; direct wire and cable experience is strongly preferred.
+* Advanced PC skills including PLC programming and CAD; Wonderware experience is a plus.
+
+### **You should be proficient in**
+
+* PLC programming
+* AC/DC and drive systems
+* Control logic and machine control
+* Wire and cable manufacturing processes
+* Wonderware (advantageous)
+* CAD
+
+### **Machines & technologies you will use**
+
+* CAD software
+* Programmable Logic Controllers (PLC)
+
+Join a team where your ideas translate into safer, smarter, and more reliable production lines—impacting essential power and communication networks worldwide.",2026-12-31,86000.0,130000.0,False,jobspy/indeed,0
+Java Developer,Proximate Technology,"Plano, TX, USA",https://www.indeed.com/viewjob?jk=c86b307e5f9780e1,"Job Description (JD)
+
+Job Title: Java Developer  
+Experience: 2–5 Years (Flexible)  
+Job Type: Full-Time  
+Skills: Java, Spring Boot, Microservices, REST API, SQL
+
+Job Summary
+
+We are looking for a skilled Java Developer responsible for designing, developing, testing, and maintaining scalable Java-based applications. The ideal candidate should have strong knowledge of Core Java, Spring Boot, Microservices, REST APIs, and database technologies.
+
+Roles and Responsibilities
+
+* Develop, enhance, and maintain enterprise applications using Java.
+* Write clean, efficient, reusable, and maintainable code.
+* Develop RESTful APIs using Spring Boot.
+* Design and implement microservices-based applications.
+* Work with relational databases such as MySQL, Oracle, or PostgreSQL.
+* Implement application security and authentication.
+* Debug, troubleshoot, and resolve application issues.
+* Write unit tests using JUnit and Mockito.
+* Collaborate with frontend developers, QA engineers, and DevOps teams.
+* Participate in code reviews and Agile/Scrum ceremonies.
+* Optimize application performance and scalability.
+* Good-to-Have Skills
+* Docker and Kubernetes
+
+Educational Qualifications
+
+* Bachelor's degree in Computer Science, IT, or a related field.
+* Strong programming and problem-solving skills.
+* AWS or Azure
+* Kafka or RabbitMQ
+* Jenkins and CI/CD
+* Basic knowledge of JavaScript and Angular/React
+
+Pay: $80.00 - $85.00 per hour
+
+Benefits:
+
+* 401(k)
+* Dental insurance
+* Health insurance
+* Life insurance
+* Paid time off
+* Vision insurance
+
+Work Location: In person",2026-12-30,80.0,85.0,False,jobspy/indeed,0
+Associate Scientific Software Engineer,The Jackson Laboratory,"Farmington, CT, USA",https://www.indeed.com/viewjob?jk=267bc61ae20b0a1d,"The Associate Scientific Software Engineer collaborates closely with scientists across JAX to develop advanced scientific software applications and systems supporting research science. This role requires effective interaction with technical team leads for daily work assignments. The successful candidate will thrive in an agile software development environment, demonstrating proficiency in various technologies and frameworks, including Python, JavaScript, HTML5, JSON, Java, MySQL, PostgreSQL, Flask, web-services, JQuery, and D3. Familiarity with mobile application development for iOS and Android, as well as traditional desktop applications, is advantageous. Comfort in a Linux command-line environment and experience with biological tools' APIs (e.g., Biomart, Intermine, Galaxy) are valued.
+
+**Key Responsibilities:**
+
+  
+
+* Work collaboratively in an agile software development environment, engaging in daily communication and idea-sharing with peers and clients.
+* Contribute to the implementation of high-quality projects from conception to execution, under the guidance of project sponsors, PIs, and project leads.
+* Actively participate in courses and workshops conducted at The Jackson Laboratory (JAX).
+* Contribute to publications and stay updated with the latest literature and technologies in bioinformatics applications.
+
+**Knowledge, Skills, and Abilities:**
+
+* 0-3 years of experience with a BS or higher degree in computer science or bioinformatics, or substantial prior work experience in writing programs for scientific research.
+* Excellent oral and written communication skills.
+* Background in genetics, genomics, and biology, or a strong eagerness to learn these sciences.
+* Proficiency in Python, JavaScript, HTML5, JSON, Java, MySQL, PostgreSQL, Flask, web-services.
+* Experience in specialized areas, including web and user interface design and development.
+* Broad knowledge of software engineering methodologies, technologies, and scientific applications.
+* Experience developing applications for hand-held and tablet devices (iOS and Android).
+* Familiarity with technologies such as JQuery and D3.
+* Comfortable working in a Linux command-line environment.
+* Experience interacting with APIs of biological tools like Biomart, Intermine, and Galaxy.
+* Interest in biology and genomics beyond what is strictly necessary for software development.
+* Successful completion of basic human genetics test and/or attendance of genetics I and II classes provided by The Jackson Laboratory.
+
+Education: Bachelor's required
+
+Experience: 0 years required/3 years preferred
+
+Pay Range: $74772 - $125184
+
+**About JAX:**
+
+The Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.
+
+Founded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org.
+
+**EEO Statement:**
+
+*The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws.*",2026-12-30,74772.0,125184.0,False,jobspy/indeed,0
+Software Developer,Innomark Communications,"Fairfield, OH, USA",https://www.indeed.com/viewjob?jk=ff726ee87d388b93,"We're looking for talented individuals to join our team! Join INNOMARK and become a part of developing, producing, and delivering impactful Visual Marketing solutions for 100+ well-known brands and retailers. INNOMARK delivers Visual Marketing solutions that attract attention, engage shoppers, and convert sales. Our mission is to create retail experiences that connect brands and consumers through effective visual communication. In-house design, engineering, printing, manufacturing, and fulfillment guarantee excellence from concept to completion. Visit www.innomarkcom.com to learn more about our work, history, and culture.
+
+Innomark Communications is seeking a candidate for a full-time, Mid to Senior-level web developer, located either at our Miamisburg or Fairfield, OH locations. The position reports to the IT Director. Hours are Monday-Friday, 8-5 p.m. A successful candidate will have excellent problem solving and critical thinking skills, and a strong ability to understand business needs and technology capabilities. A strong desire to learn and grow is essential for this position.
+
+**Position Summary:**
+
+Participate in requirements gathering sessions to gather business processes, current and desired. Use requirements gathered to design systems that fit the desired functionality of current or new systems. Develop and deploy code that fits the requirements gathered. Participate in testing at all stages, refactoring legacy and new code as needed.
+
+**Job Responsibilities:**
+
+* Design and develop extensible systems based on business requirements, including required infrastructure.
+* Participate in requirements gathering sessions
+* Provide estimates for task completion time
+* Participate in collaborative code reviews.
+* Participate in collaborative code development
+* Participate in the aspects of a pseudo-agile development environment
+* Troubleshoot application and system bugs and provide effective and timely solutions.
+* Provide User-Training documentation.
+
+**Skills and Abilities:**
+
+* Excellent understanding of object-oriented design and development principles Highly self-motivated, self-starter mentality
+* Time management, prioritization, and multi-tasking skills
+* Ability to apply relational database design principles.
+* Strong written and verbal communication skills
+* Ability to excel in a collaborative environment
+* Ability to provide feedback in a way that enables others
+* Strong experience with Web design concepts and ability to utilize HTML, CSS, and JavaScript and well-versed with source control systems (TFS preferred)
+* Familiarity with Windows operating systems (Windows 10/11, Windows Server 2012R2-2022) Experience with Microsoft Office
+* Experience with Microsoft SQL Server (2012-2019) creating and running stored procedures
+
+**Job Requirements:**
+
+* Bachelor’s Degree or equivalent experience, 4 or more years of related .net (ASP, VB, C#, MVC) experience; Exceptional people skills and ability to interface successfully with the customer.
+* Strong understanding of programming theory
+* Experience planning and successfully executing complex development projects.
+* Experience with Scrum, Agile or similar methodology. Experience with mobile development and MVC a plus.
+
+**Desired skills:**
+
+* BS in CS or IT; Agile development experience
+
+**Benefits**
+
+* Medical Insurance
+* Dental Insurance
+* Vision Insurance
+* 401(K) Matching
+* 10 Paid Holidays
+* Paid Time Off
+* Flexible Spending Account
+
+Innomark is an Equal Opportunity Employer. Qualified applicants will be considered without regard to age, race, creed, color, national origin, ancestry, marital status, affectional or sexual orientation, gender identity or expression, disability, nationality, sex, or veteran status.",2026-12-30,,,False,jobspy/indeed,0
+Staff - Software Engineer,American Express,"Phoenix, AZ, USA",https://www.indeed.com/viewjob?jk=324cfa8abf522032,"**Staff Engineer – Site Reliability Engineering**
+
+The Site Reliability Engineering (SRE) organization at American Express is seeking an experienced Staff Engineer to drive enterprise-scale engineering solutions that strengthen technology foundations, improve reliability and security, reduce systemic technology risks, and advance intelligent automation.
+
+This is a senior individual contributor role that combines hands-on software engineering, full-stack infrastructure expertise, architectural leadership, and cross-organizational technical influence.
+
+You will partner with SRE Directors, engineering teams, architects, and technology leaders to identify systemic engineering challenges, shape technical strategy, and develop scalable solutions that improve how technology platforms are built, secured, deployed, and operated across the enterprise.
+
+  
+
+**Minimum Qualifications**
+
+* Bachelor's degree in Computer Science, Engineering, or a related technical field, or equivalent practical experience.
+* 12+ years of experience in software engineering, Site Reliability Engineering, infrastructure engineering, platform engineering, or related technical disciplines.
+* Strong hands-on software engineering expertise with proficiency in one or more modern programming languages such as Python, Go, Java, or TypeScript.
+* Deep technical expertise in distributed systems, infrastructure engineering, cloud-native architectures, and enterprise-scale software development.
+* Strong understanding of SRE principles, SDLC, CI/CD, DevSecOps, vulnerability remediation, and infrastructure automation.
+* Demonstrated experience architecting, developing, and scaling production-grade engineering solutions across complex technology environments.
+Proven ability to lead complex technical initiatives and influence engineering direction across multiple organizations.  
+
+**Preferred Qualifications**
+
+* Experience driving enterprise-scale vulnerability remediation, technology lifecycle management, infrastructure modernization, or engineering transformation.
+* Experience with Kubernetes, hybrid cloud, Infrastructure as Code, GitOps, Cloud Native Buildpacks, and automated image lifecycle management.
+* Experience with CI/CD pipeline hardening, automated testing frameworks, progressive delivery, automated rollback, and software supply-chain security.
+* Hands-on experience developing Generative AI, agentic AI, AIOps, or intelligent automation solutions.
+* Familiarity with agentic AI frameworks, Model Context Protocol (MCP), retrieval-augmented generation (RAG), tool integration, and AI evaluation frameworks.
+* Experience with Forward-Deployed Engineering or rapid engineering approaches to solving complex domain-specific problems.
+Experience operating within large-scale, complex, or highly regulated technology environments.  
+
+**Leadership Characteristics**
+
+* Demonstrates technical depth, engineering ownership, and a hands-on approach to solving complex problems.
+* Thinks systemically and develops sustainable solutions that deliver enterprise-wide value.
+* Influences technical direction through engineering credibility, collaboration, and sound architectural judgment.
+* Balances innovation and engineering velocity with reliability, security, scalability, and operational safety.
+Communicates complex technical concepts, trade-offs, and recommendations effectively across engineering and senior leadership audiences.  
+
+**Employment eligibility to work with American Express in the United States is required as the company will not pursue visa sponsorship for these positions.**
+
+  
+
+At American Express, our culture is built on a 175-year history of innovation, shared values and Leadership Behaviors, and an unwavering commitment to back our customers, communities, and colleagues. From delivering differentiated products to providing world-class customer service, we operate with a strong risk mindset, ensuring we continue to uphold our brand promise of trust, security, and service.
+
+As part of Team Amex, you’ll experience our powerful backing with comprehensive support for your holistic well-being and many opportunities to learn new skills, develop as a leader, and grow your career. Here, your voice and ideas matter, your work makes an impact, and together, you will help us define the future of American Express.
+
+  
+
+We back you with benefits that support your holistic well-being so you can be and deliver your best. This means caring for you and your loved ones' physical, financial, and mental health, as well as providing the flexibility you need to thrive personally and professionally:
+
+* Competitive base salaries
+* Bonus incentives
+* 6% Company Match on retirement savings plan
+* Free financial coaching and financial well-being support
+* Comprehensive medical, dental, vision, life insurance, and disability benefits
+* Flexible working model with hybrid, onsite or virtual arrangements depending on role and business need
+* 20+ weeks paid parental leave for all parents, regardless of gender, offered for pregnancy, adoption or surrogacy
+* Free access to global on-site wellness centers staffed with nurses and doctors (depending on location)
+* Free and confidential counseling support through our Healthy Minds program
+* Career development and training opportunities
+
+For a full list of Team Amex benefits, visit our Colleague Benefits Site .
+
+American Express is an equal opportunity employer and makes employment decisions without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran status, disability status, age, or any other status protected by law. American Express will consider for employment all qualified applicants, including those with arrest or conviction records, in accordance with the requirements of applicable state and local laws, including the California Fair Chance Act, the Los Angeles County Fair Chance Ordinance for Employers, and the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance. For positions covered by federal and/or state banking regulations, American Express will comply with such regulations as it relates to the consideration of applicants with criminal convictions.
+
+  
+
+We back our colleagues with the support they need to thrive, professionally and personally. That's why we have Amex Flex, our enterprise working model that provides greater flexibility to colleagues while ensuring we preserve the important aspects of our unique in-person culture. Depending on role and business needs, colleagues will either work onsite, in a hybrid model (combination of in-office and virtual days) or fully virtually.
+
+  
+
+US Job Seekers - Click to view the “ Know Your Rights ” poster. If the link does not work, you may access the poster by copying and pasting the following URL in a new browser window: https://www.eeoc.gov/poster.",2026-12-30,144250.0,256250.0,False,jobspy/indeed,0
